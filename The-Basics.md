@@ -60,7 +60,7 @@ The `Full Scale Example` is an example that takes everything explained into acco
 
 
 ### Trigger List
-See here for a comprehensive list of triggers and how they get activated.
+See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Triggers) for a comprehensive list of triggers and how they get activated.
 
 
 ### Intermediate Features
