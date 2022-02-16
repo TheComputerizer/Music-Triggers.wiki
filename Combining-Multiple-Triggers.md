@@ -1,1 +1,1 @@
-WIP
+Sometimes, you may want to be able to have a song only play while 2 or more triggers are active at the same time. To accomplish this, you must put the desired song in _both_ triggers with an `@` in the beginning.
