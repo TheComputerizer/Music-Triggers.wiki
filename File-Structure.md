@@ -25,7 +25,7 @@ The file `debug.toml` or `debugoptions.cfg` is a config file with many debug opt
 
 The file `musictriggers.txt` or `musictriggers.cfg` is the main config file for the mod where you will link your songs to in game triggers. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/The-Basics) to get started
 
-The file `redirect.txt` is initially an empty file. See here (link tbd) to what its function it
+The file `redirect.txt` is initially an empty file. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Redirect) to what its function it
 
 The file `registration.txt` or `registry.cfg` is a file with registration options. See here (link tbd) for what those do
 
