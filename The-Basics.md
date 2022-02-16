@@ -61,3 +61,15 @@ The next 2 `Example` lines go more in to depth with actual examples using both t
 The `Final Note` explains what the biome time is, and if you are confused by the wording, it is the number of ticks in which the trigger for that biome will still be active after leaving the biome. This is useful if you are travelling along the edge of a biome which may cause you to switch in between biomes often causing the music to switch as well.
 
 The `Full Scale Example` is an example that takes everything explained into account and shows you how to use everything together.
+
+
+### Intermediate Features
+Priority
+Fade
+Trigger Combinations
+
+
+### Advanced Features
+Transitions
+Redirect
+Pitch & Music Linking
