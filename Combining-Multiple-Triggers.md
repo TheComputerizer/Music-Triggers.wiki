@@ -14,4 +14,4 @@ Note that this is a very basic example, and you are free to add priority, fade, 
 
 Additionally, you are not limited to 2 triggers when combining them. You can combine as many as you want to.
 
-For a more in depth explanation on what decides when the combinations are played, refer to the 
+For a more in depth explanation on what decides when the combinations are played, refer to the [priority system](https://github.com/TheComputerizer/Music-Triggers/wiki/Priority).
