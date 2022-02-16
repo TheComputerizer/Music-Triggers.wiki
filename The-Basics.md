@@ -59,6 +59,10 @@ The `Final Note` explains what the biome time is, and if you are confused by the
 The `Full Scale Example` is an example that takes everything explained into account and shows you how to use everything together.
 
 
+### Trigger List
+See here for a comprehensive list of triggers and how they get activated.
+
+
 ### Intermediate Features
 
 [Priority](https://github.com/TheComputerizer/Music-Triggers/wiki/Priority)
