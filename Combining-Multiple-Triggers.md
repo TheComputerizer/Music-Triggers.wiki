@@ -10,4 +10,8 @@ Songs=<
 minecraft:forest,@song3
 >
 ```
-Note that this is a very basic example, and you are free to add priority, fade, and time parameters to teh biome trigger after the song name if you so choose.
+Note that this is a very basic example, and you are free to add priority, fade, and time parameters to the biome trigger after the song name if you so choose.
+
+Additionally, you are not limited to 2 triggers when combining them. You can combine as many as you want to.
+
+For a more in depth explanation on what decides when the combinations are played, refer to the 
