@@ -21,10 +21,6 @@ song3
 ```
 
 
-### Priority
-The priority system dictates which trigger will actually get played when there are multiple currently playable triggers. More information on that can be found [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Priority).
-
-
 ### Special Triggers
 Certain songs have extra information and examples above their song blocks. These are special triggers that require additional parameters to function properly. For example, if you look at the biome trigger within the config, you are greeted with this large block of text
 ```
@@ -65,17 +61,12 @@ The `Full Scale Example` is an example that takes everything explained into acco
 
 ### Intermediate Features
 
-Priority
-
-Fade
-
+[Priority](https://github.com/TheComputerizer/Music-Triggers/wiki/Priority)
+[Fade](https://github.com/TheComputerizer/Music-Triggers/wiki/Fade)
 Trigger Combinations
-
 
 ### Advanced Features
 
 [Transitions](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
-
-Redirect
-
+[Redirect](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
 Pitch & Music Linking
