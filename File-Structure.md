@@ -21,7 +21,7 @@ titlecards.cfg
 
 The folder called `songs` is a resource pack that gets registered from within the config folder and that is where all your songs will go. For those familiar with resource packs, Here (link tbd) is more information regarding what you can do with that information.
 
-The file `debug.toml` or `debugoptions.cfg` is a config file with many debug options outlined more in depth here (link tbd)
+The file `debug.toml` or `debugoptions.cfg` is a config file with many debug options outlined more in depth [here](https://github.com/TheComputerizer/Music-Triggers/wiki/The-Basics).
 
 The file `musictriggers.txt` or `musictriggers.cfg` is the main config file for the mod where you will link your songs to in game triggers. See here (link tbd) to get started
 
