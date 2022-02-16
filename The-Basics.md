@@ -62,11 +62,15 @@ The `Full Scale Example` is an example that takes everything explained into acco
 ### Intermediate Features
 
 [Priority](https://github.com/TheComputerizer/Music-Triggers/wiki/Priority)
+
 [Fade](https://github.com/TheComputerizer/Music-Triggers/wiki/Fade)
-Trigger Combinations
+
+[Trigger Combinations](https://github.com/TheComputerizer/Music-Triggers/wiki/Combining-Multiple-Triggers)
 
 ### Advanced Features
 
 [Transitions](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
+
 [Redirect](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
-Pitch & Music Linking
+
+[Pitch & Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
