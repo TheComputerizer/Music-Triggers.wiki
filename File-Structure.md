@@ -1,4 +1,4 @@
-All of the files you need for Music Triggers will be located in your main config directory under the folder called `MusicTriggers`. Within that folder you will have an additional folder and 4 files that end in either `.cfg`, `.txt`, or `.toml` depending on whether you are in 1.12.2 or 1.16+.
+All of the files you need for Music Triggers will be located in your main config directory under the folder called `MusicTriggers`. Within that folder you will have an additional folder and 5 files that end in either `.cfg`, `.txt`, or `.toml` depending on whether you are in 1.12.2 or 1.16+.
 
 It should look like this for 1.16+
 ```
