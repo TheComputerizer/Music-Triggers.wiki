@@ -47,4 +47,18 @@ Biome
 
 Lets break this down line by line.
 
-First off, you have the `Format` line. What this means, is that instead of just putting the songname in the `Songs` block, you need some additional parameters like what is shown. In this case, we have `Format: "BiomeResourceName,SongName,(Optional)Priority:[min: -99, max: 2147483647 ],(Optional)Fade Time:[in ticks, default: 0],(Optional)Biome Time[default: 20]"`. `BiomeResourceName` is the resource location name of the biome you wish to apply the song to. This can be obtained easily through the debug info. More information on that can be found here.
+First off, you have the `Format` line. What this means, is that instead of just putting the songname in the `Songs` block, you need some additional parameters like what is shown. In this case, we have `Format: "BiomeResourceName,SongName,(Optional)Priority:[min: -99, max: 2147483647 ],(Optional)Fade Time:[in ticks, default: 0],(Optional)Biome Time[default: 20]"`. `BiomeResourceName` is the resource location name of the biome you wish to apply the song to. This can be obtained easily through the debug info. More information on that can be found [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Debug). `(songname)` is the name of your song. In the case of the 3 songs mentioned above, lets use `song2.ogg`. This means that our songname is just `song2`. `Priority` is a priority integer. `Fade` is a fade integer. `Biome Time` is another integer, explained further in the final note below. Note that anything denoted with `(Optional)` in the Format line does _not_ need to be included
+
+Given the songname of `song2`, a very basic working example of a song you want to play in the forest would be `minecraft:forest,song2`
+
+The next line is a `Note` that mentions the priority. To further explain this, each separate biome you specify counts as a separate trigger internally within the code. The `Note` is saying that when you are adding 2 or more songs to the same biome(trigger), you only need to specify the priority for that on one of those lines and it will be applied. If 2 separate priorities are specified for the same biome/trigger, it will take the latest/lowest down.
+
+Next, we have an `Example` line that adds on a priority in addition to the biome name and song name. Please note that all the `Example` lines are just examples and not the only way you can configure it. You do not have to match the priorty number of `11111` or include it at all
+
+The `Additional Note` line mentions regexing. What this means is that instead of specifying the entire resource location of `minecraft:forest`, you can just put `forest` and any biome with the word `forest` in it will be included and applied.
+
+The next 2 `Example` lines go more in to depth with actual examples using both the regexing and the optional priority parameter.
+
+The `Final Note` explains what the biome time is, and if you are confused by the wording, it is the number of ticks in which the trigger for that biome will still be active after leaving the biome. This is useful if you are travelling along the edge of a biome which may cause you to switch in between biomes often causing the music to switch as well.
+
+The `Full Scale Example` is an example that takes everything explained into account and shows you how to use everything together.
