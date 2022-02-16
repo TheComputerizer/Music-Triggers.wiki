@@ -73,4 +73,4 @@ The `Full Scale Example` is an example that takes everything explained into acco
 
 [Redirect](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
 
-[Pitch & Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Title-Cards-&-Image-Cards)
+[Pitch & Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Pitch-&-Music-Linking)
