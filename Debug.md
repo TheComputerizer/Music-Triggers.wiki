@@ -1,4 +1,3 @@
-# Debug Config
 Within this file, you will see 5 options.
 ```
 ShowDebugInfo
