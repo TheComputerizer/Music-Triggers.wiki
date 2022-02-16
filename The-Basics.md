@@ -41,7 +41,6 @@ Biome
 		Final Note: The biome time will allow the trigger to persist after leaving the specified biome for that amount of time
 		Full Scale Example: swamp,(songname),11111,50,30
 		Songs=<
-		plains,genericday7,1111222,100
 		>
 ```
 
