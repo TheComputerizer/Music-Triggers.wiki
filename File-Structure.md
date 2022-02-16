@@ -27,6 +27,6 @@ The file `musictriggers.txt` or `musictriggers.cfg` is the main config file for 
 
 The file `redirect.txt` is initially an empty file. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Redirect) to what its function it
 
-The file `registration.txt` or `registry.cfg` is a file with registration options. See here (link tbd) for what those do
+The file `registration.txt` or `registry.cfg` is a file with registration options. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Registration) for what those do
 
 The file `transitions.txt` or `titlecards.cfg` is how you create title cards and image cards and link them to in game triggers. See here (link tbd) to get started on that
