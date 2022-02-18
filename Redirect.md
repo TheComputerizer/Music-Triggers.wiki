@@ -8,3 +8,5 @@ var2,song1
 lol,song2
 arandomlongvariablename,song2
 ```
+
+These variable names can now be used in the place of a song name in your main config and they will play the song you linked them to here.
