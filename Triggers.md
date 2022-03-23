@@ -654,3 +654,114 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+
+## Dimension
+
+Versions: `All`
+
+Description: `Plays when the player is in the correct dimension`
+
+Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The id of the dimension. This can be regexed in 1.16+ where dimension ids are strings.
+(Accepts any integer value for 1.12.2 or any string value for 1.16+)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Biome
+
+Versions: `All`
+
+Description: `Plays when the player is in the correct biome`
+
+Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, biome_category, rain_type, biome_temperature, biome_cold, biome_rainfall, biome_rainfall_higher, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The id of the biome. This can be regexed.
+(Accepts any string value)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+biome_category: The category that the biome must belong to.
+(Below are the category names from the 1.18 source code)
+"none"
+"taiga"
+"extreme_hills"
+"jungle"
+"mesa"
+"plains"
+"savanna"
+"icy"
+"the_end"
+"beach"
+"forest"
+"ocean"
+"desert"
+"river"
+"swamp"
+"mushroom"
+"nether"
+"underground"
+"mountain"
+
+rain_type: The type of precipitation the biome provides
+(Accepts none, rain, or snow)
+
+biome_temperature: The temperature of the biome must be greater than or equal to this value
+(Accepts any float value)
+
+biome_cold: If this is true, biome_temperature will check if the temperature is less than or equal to value set
+(Accepts true/false)
+
+biome_rainfall: The downfall of the biome must be greater than this value
+(Accepts any float value)
+
+biome_rainfall_higher: If this is false, biome_rainfall will check if the downfall of the biome is less than the value set
+(Accepts true/false)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
