@@ -123,3 +123,46 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+
+## Light
+
+Versions: `All`
+
+Description: `Plays when the light level is under the specified amount` 
+
+Parameters: `priority, fade, level*, time, delay, operator, identifier*, sky_light, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+level: The light level to check for
+(Accepts any integer between 1-15)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+start: When the trigger should activate. Note that the string values automatically set the end to the correct place.
+(Accepts day, night, sunset, sunrise, or any number 0-24)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+skylight: If false, the trigger will not take skylight into account
+(Accepts true/false)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
