@@ -309,7 +309,7 @@ priority: The priority number.
 fade: The number of ticks it takes the song from the previous trigger to fade out
 (Accepts any positive integer value)
 
-fade: The percentage of health to check for
+level: The percentage of health to check for
 (Accepts any integer value between 0-100)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
