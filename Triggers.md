@@ -1032,3 +1032,116 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+## PVP
+
+Versions: `All`
+
+Description: `Plays when the player is fighting with another player`
+
+Parameters: `priority, fade, time, delay, operator, identifier*, victory_id, victory_timeout, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+victory_id: The ID of the victory trigger to activate.
+(Accepts any integer value)
+
+victory_timeout: The number of ticks after the trigger is no longer activate to check if the player that triggered it was killed.
+(Accepts any positive integer value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Advancement
+
+Versions: `All`
+
+Description: `Plays when the player gets an advancement. Can be set to specific advancements`
+
+Parameters: `priority, fade, time, delay, advancement, operator, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+advancement: The name of the the advancement required to activate the trigger. This can be regexed. Leave blank for it to activate for any advancement
+(Accepts any string value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Raid
+
+Versions: `1.16+`
+
+Description: `Plays when during a raid`
+
+Parameters: `priority, fade, level, time, delay, operator, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+level: The wave of the raid that must be reached before the trigger gets activated
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
