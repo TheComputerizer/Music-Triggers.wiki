@@ -803,3 +803,76 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+
+## Mob
+
+Versions: `All`
+
+Description: `Plays when there are enough mobs in range that meet the parameters set. This trigger can also be used for bosses and hordes`
+
+Parameters: `priority, fade, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+level: The number of number that need to meet the set parameters for the trigger to activate
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The name or id of the mob.
+(Accepts any string value)
+Special Case: If resource_name is set to MOB it will be count any hostile mob
+Special Case: If resource_name is set to BOSS the trigger will check if there is a boss bar visible on the screen.
+     Only the health, horde_health_percentage, victory, and victory_id parameters will be checked for mobs in this case.
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+detection_range: The range in which to check for mobs. The default is 16.
+(Accepts any positive integer value)
+
+mob_targetting: If true, the mob must be targeting the player.
+(Accepts true/false)
+
+horde_targetting_percentage: The percentage of the level set of mobs that need to be targeting the player for the trigger to activate
+(Accepts any integer value between 0-100)
+
+health: The health percentage of the mob must be at or below the value set
+(Accepts any integer value between 0-100)
+
+horde_health_percentage: The percentage of the level set of mobs that need to have the correct health percentage for the trigger to activate
+(Accepts any integer value between 0-100)
+
+victory: If true, when the mobs that activated this are killed, the victory trigger will be activated.
+(Accepts true/false)
+
+victory_id: The ID of the victory trigger to activate.
+(Accepts any integer value)
+
+infernal: REQUIRES THE MOD INFERNAL MOBS TO BE INSTALLED. The mob must have an infernal name matching the one set 
+(Accepts any string value)
+
+victory_timeout: The number of ticks after the trigger is no longer activate to check if the mobs that triggered it were killed.
+(Accepts any positive integer value)
+
+mob_nbt: The nbt data of the mob must contain the set key
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
