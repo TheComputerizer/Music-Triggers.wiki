@@ -97,7 +97,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 operator: A logical operator to determine how the trigger should get checked
 (Accepts and/not)
 
-start: When the trigger should activate. Note that the string values automatically set the end to the correct places.
+start: When the trigger should activate. Note that the string values automatically set the end to the correct place.
 (Accepts day, night, sunset, sunrise, or any number 0-24)
 
 identifier: A unique string to identify an instance of a trigger
