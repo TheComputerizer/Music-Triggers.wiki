@@ -876,3 +876,159 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+
+## Victory
+
+Versions: `All`
+
+Description: `Plays after a mob or pvp trigger after all opponents have been killed`
+
+Parameters: `priority, fade, time, delay, operator, identifier*, victory_id*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+victory_id: The integer id of the trigger.
+(Accepts any integer value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Gui
+
+Versions: `All`
+
+Description: `Plays when the correct gui screen is active`
+
+Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The name of the gui to activate the trigger. This can be regexed.
+(Accepts any String value)
+Special Case: If resource_name is set to CREDITS, it will play during the credits after you beat the ender dragon.
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Effect
+
+Versions: `All`
+
+Description: `Plays when the player has the correct effect active`
+
+Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The name of the effect to activate the trigger. This can be regexed.
+(Accepts any String value)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Zones
+
+Versions: `All`
+
+Description: `Plays when the player is within the bounds of the set coordinates`
+
+Parameters: `priority, fade, time, delay, operator, zone*, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+zone: The coordinate bounds the player must be in for the trigger to be active.
+The zone parameter should be formatted as follows within the config file, where 0 can be replaced by your desired coordinates. Alternatively, just use the in game gui to set it.
+[song.trigger.zone]
+     x_min = "0"
+     y_min = "0"
+     z_min = "0"
+     x_max = "0"
+     y_max = "0"
+     z_max = "0"
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
