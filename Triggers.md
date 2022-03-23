@@ -765,3 +765,4 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+*Only one of `resource_name`, `biome_category`, `rain_type`, `biome_temperature`, or `biome_rainfall` needs to be set. The ones that are not set will automatically pass.
