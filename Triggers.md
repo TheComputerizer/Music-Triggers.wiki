@@ -327,3 +327,132 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
 ```
+
+
+## Dead
+
+Versions: `All`
+
+Description: `Plays when the player is dead` 
+
+Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Creative
+
+Versions: `All`
+
+Description: `Plays when the player's gamemode is set to creative` 
+
+Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+
+## Spectator
+
+Versions: `All`
+
+Description: `Plays when the player's gamemode is set to spectator`
+
+Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
+
+## Riding
+
+Versions: `All`
+
+Description: `Plays when the player is riding an entity. Allows particular mobs to be specified`
+
+Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The name or id of the mob that should be ridden. Do not include this if you want the trigger to work with any mob.
+(Accepts any string value)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
