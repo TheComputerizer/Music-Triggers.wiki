@@ -662,7 +662,7 @@ Versions: `All`
 
 Description: `Plays when the player is in the correct dimension`
 
-Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
@@ -766,3 +766,40 @@ time_switch: If true, the time parameter will only be in effect when the trigger
 (Accepts true/false)
 ```
 *Only one of `resource_name`, `biome_category`, `rain_type`, `biome_temperature`, or `biome_rainfall` needs to be set. The ones that are not set will automatically pass.
+
+
+## Structure
+
+Versions: `All`
+
+Description: `Plays when the player is in the bounding box of the correct structure`
+
+Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade: The number of ticks it takes the song from the previous trigger to fade out
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not)
+
+resource_name: The id of the structure.
+(Accepts any string value)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+```
