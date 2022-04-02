@@ -1,5 +1,3 @@
-WIP
-
 _**THIS PAGE WAS WRITTEN FOR 5.0 PRIOR TO IT'S RELEASE. IT WILL NOT BE HELPFUL IF YOU ARE ON 4.1**_
 
 The page contains a comprehensive list of all triggers, along with a short descriptions of what they are, which versions of the game you can find them in, and all parameters that they can accept. Any parameter with a * after it is required for that trigger to function correctly
