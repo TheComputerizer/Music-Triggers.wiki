@@ -12,6 +12,8 @@ transitions.toml
 
 The folder called `songs` is a resource pack that gets registered from within the config folder and that is where all your songs will go. For those familiar with resource packs, [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Resource-Packs) is more information regarding what you can do with that information.
 
+The file `commands.toml` is a config file that allows you to execute commands when triggers get activated. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Commands) to find out how to use it.
+
 The file `debug.toml` is a config file with many debug options outlined more in depth [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Debug).
 
 The file `musictriggers.toml` is the main config file for the mod where you will link your songs to in game triggers. See [here](https://github.com/TheComputerizer/Music-Triggers/wiki/The-Basics) to get started
