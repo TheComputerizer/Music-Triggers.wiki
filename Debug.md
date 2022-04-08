@@ -1,9 +1,8 @@
-Within this file, you will see 5 options.
+Within this file, you will see 4 options.
 ```
 ShowDebugInfo
 ShowJustCurSong
 SilenceIsBad
-enableRedirect
 blockedmods
 ```
 
@@ -12,7 +11,5 @@ blockedmods
 `ShowJustCurSong` is a boolean. When true and given that `ShowDebugInfo` is also true, the debug info will _only_ show the name of the current playing song and not any of the other usual information.
 
 `SilenceIsBad` is a boolean. Normally, this mod silences all non record music from the mods of the blocked mod ids. Vanilla music is silenced by default. This option will allow vanilla and blocked music to be able to play when there is no active music playing from Music Triggers.
-
-`enableRedirect` is a boolean. This is depreciated and does not do anything at the moment.
 
 `blockedmods` is an array of mod ids. Any mod with its mod id specified here will have its music silenced by default. This is useful when you want to override the music of a custom dimension. An example of a mod id is `twilightforest`
