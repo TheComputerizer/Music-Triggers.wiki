@@ -38,4 +38,4 @@ As you can see, the same trigger was defined twice with 2 different identifiers.
         identifier = "n"
 ```
 
-As noted in the basics, all parameters get inherited from the first instance of a trigger. That is, since "time-n" was already defined higher up in the file, we do not need to and in fact should not redefine the parameters within song3. Parameters set from the first instance cannot be overridden, even if they were not specifically set!
+As noted in [the basics](https://github.com/TheComputerizer/Music-Triggers/wiki/The-Basics), all parameters get inherited from the first instance of a trigger. That is, since "time-n" was already defined higher up in the file, we do not need to and in fact should not redefine the parameters within song3. Parameters set from the first instance cannot be overridden, even if they were not specifically set!
