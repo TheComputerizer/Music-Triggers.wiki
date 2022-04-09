@@ -62,12 +62,13 @@ In this case, the generic trigger will fade in for 200 ticks when it gets activa
 
 There is a lot more this mod has to offer than simply playing songs based on triggers. It also provides advanced functionality for manipulating the music as you please. Here are some important points to go over:
 
-* Song Parameters
+* [Song Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/Song-Parameters)
 * Universal Parameters
 * [Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Linking)
 * [Music Discs](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Discs)
 * Loop Points
 * A Complex Example
+* The In-Game GUI
 
 ## Issues & Support
 
