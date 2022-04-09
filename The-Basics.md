@@ -64,7 +64,7 @@ There is a lot more this mod has to offer than simply playing songs based on tri
 
 * Song Parameters
 * Universal Parameters
-* Music Linking
+* [Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Linking)
 * Music Discs
 * Loop Points
 * A Complex Example
