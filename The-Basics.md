@@ -43,3 +43,17 @@ One big difference with the new TOML format is that there is no need to use a re
 There is quite a bit to take in here. First, notice the double brackets. Once again, these are used whenever the same table is reused within a block. If I were to specify another `song1` block with a different trigger, I would _not_ need those double brackets. Next, as you can see, each trigger has 4 parameters that are getting set. There is first the `name`, which is the name of the trigger and required for every trigger. Next up is the `priority`. Priority is a strictly numerical value in which if there are multiple triggers which can play at once, the one with the highest number priority will always get played, if there are any available songs for it to play. The next line is different for each of the triggers. The time trigger has `start`, and the dimension trigger has `resource_name`. This is due to the fact that each trigger has a different set of parameters which it can take on, and that you do not have to define every possible parameter for a trigger for it to work. You should only use the ones you need. Finally, there is the `identifier` parameter. This is a unique parameter that you can learn more about [here](https://github.com/TheComputerizer/Music-Triggers/wiki/Identifier-System).
 
 [Here](https://github.com/TheComputerizer/Music-Triggers/wiki/Triggers) is a list of every single trigger and the parameters each can take on
+
+Note that if you add more than 1 song to a trigger, only the first song block that contains the trigger can set the parameters for that trigger. In the case of the config, the "first" song block means the one highest up that appears first within the file as you are scrolling down. Also regarding adding multiple songs to the same trigger. Here is what that would look like
+```
+[song1]
+    [song1.trigger]
+        name = "generic"
+        fade_in = "200"
+        fade_out = "100"
+
+[song2]
+    [song2.trigger]
+        name = "generic"
+```
+In this case, the generic trigger will fade in for 200 ticks when it gets activated, fade out for 100 ticks when it is no longer active, and be able to play both `song1` and `song2` when active
