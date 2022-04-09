@@ -1,1 +1,1 @@
-Under Construction for 5.0
+The identifier system is a new system used with the new config format. This is a special parameter that is required for triggers that can have multiple different instances. You can check if a trigger needs an identifier over on the triggers page.
