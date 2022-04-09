@@ -68,7 +68,7 @@ There is a lot more this mod has to offer than simply playing songs based on tri
 * [Music Discs](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Discs)
 * Loop Points
 * A Complex Example
-* The In-Game GUI
+* In-Game GUI
 
 ## Issues & Support
 
