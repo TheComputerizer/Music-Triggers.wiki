@@ -57,3 +57,10 @@ Note that if you add more than 1 song to a trigger, only the first song block th
         name = "generic"
 ```
 In this case, the generic trigger will fade in for 200 ticks when it gets activated, fade out for 100 ticks when it is no longer active, and be able to play both `song1` and `song2` when active
+
+## Advanced Functionality
+
+There is a lot more this mod has to offer than simply playing songs based on triggers. It also provides advanced functionality for manipulating the music as you please. Here are some important points to go over:
+
+* Song Parameters
+* Music Linking
