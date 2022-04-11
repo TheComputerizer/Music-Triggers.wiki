@@ -20,9 +20,9 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 #################################
 #	Song Sections		#
 #################################
-#Instantiading mob triggers, for every section, with different health values, so that they can later be referenced by music linking
-#Songs chosen here dont matter, since we only care about the: mob trigger instace.
-#Sections only have to be instatiated  here, if there are 2 or more sections are wanted, since the first senction one will be taken care of in the "actual trigger"
+#Instantiating mob triggers, for every section, with different health values, so that they can later be referenced by music linking
+#Songs chosen here dont matter, since we only care about the: mob trigger instance.
+#Sections only have to be instantiated  here, if there are 2 or more sections are wanted, since the first section one will be taken care of in the "actual trigger"
 #Adding the "trigger blocker" will keep the triggers from ever going off on their own.
 
 ###########
