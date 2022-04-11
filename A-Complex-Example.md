@@ -88,7 +88,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 #################################
 #	Song Outro		#
 #################################
-#Instantiading a victory trigger, so that it can later be referenced by music linking.
+#Instantiating a victory trigger, so that it can later be referenced by music linking.
 #Songs chosen here dont matter, since we only care about the: victory trigger instance.
 #Adding the "trigger blocker" will keep the triggers from ever going off on their own.
 
