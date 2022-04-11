@@ -2,8 +2,8 @@ The phrase "music linking" in this case means that you have 2 or more songs play
 
 First off when using music linking, you must specify the default trigger, or in the case of trigger combinations, all of the default triggers. In this case, default just means the base trigger(s) that are needed for the song block to play, next you can specify some extra parameters for the base song and then the linking blocks afterwards. Here is a short example of music linking in use
 ```
-[[song1]]
-    [[song1.trigger]]
+[song1]
+    [song1.trigger]
         name = "creative"
         priority = "2"
 
@@ -60,3 +60,5 @@ fade_out: The number ticks it takes the linked song to fade out
 triggers: The list of triggers that must be active for the linked song to activate
 (Accepts an array of strings)
 ```
+
+Note that just like with songs and triggers, you can specify multiple linked song blocks by using double brackets.
