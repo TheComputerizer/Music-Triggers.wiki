@@ -41,3 +41,23 @@ vague: If this is set to true, the title card will play when the triggers are on
 ## Image Cards
 
 Image cards are images that appear when a trigger or multiple triggers activate. For example
+```
+[image]
+    name  = "moon"
+    scale_x = "200"
+    scale_y = "200"
+    time = "1000"
+    triggers = [ "time-night" ]
+```
+Static images must be png images, but you can also have animated image cards! Here is an example of that
+```
+[image]
+    name  = "animated_moon"
+    scale_x = "200"
+    scale_y = "200"
+    time = "1000"
+    triggers = [ "time-night" ]
+    [image.animation]
+        delay = "10"
+```
+Animated images can be gifs, mp4s, or a png with an accompanying png.mcmeta file. However, animated images are simply the source media broken into individual frames with the original quality kept, so use them with caution!
