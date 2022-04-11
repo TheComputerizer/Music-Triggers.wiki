@@ -49,7 +49,7 @@ Image cards are images that appear when a trigger or multiple triggers activate.
     time = "1000"
     triggers = [ "time-night" ]
 ```
-Static images must be png images, but you can also have animated image cards! Here is an example of that
+Static images must be png images, but you can also have animated image cards. Here is an example of that
 ```
 [image]
     name  = "animated_moon"
@@ -61,3 +61,7 @@ Static images must be png images, but you can also have animated image cards! He
         delay = "10"
 ```
 Animated images can be gifs, mp4s, or a png with an accompanying png.mcmeta file. However, animated images are simply the source media broken into individual frames with the original quality kept, so use them with caution!
+
+Multiple image cards can be specified with double brackets.
+
+The accepted image card parameters are: `name`, `vertical`, `horizontal`, `scale_x`, `scale_y`, `time`, `fade_in`, `fade_out`, `triggers`, `play_once`, `vague`, `delay`, `split`, `frames_skipped`
