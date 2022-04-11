@@ -67,7 +67,7 @@ There is a lot more this mod has to offer than simply playing songs based on tri
 * [Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Linking)
 * [Music Discs](https://github.com/TheComputerizer/Music-Triggers/wiki/Music-Discs)
 * [Loop Points](https://github.com/TheComputerizer/Music-Triggers/wiki/Loop-Points)
-* A Complex Example
+* [A Complex Example](https://github.com/TheComputerizer/Music-Triggers/wiki/A-Complex-Example)
 * In-Game GUI
 
 ## Issues & Support
