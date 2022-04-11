@@ -1,4 +1,4 @@
-_**THIS PAGE IS STILL A WIP**_
+_**THIS PAGE IS STILL A WIP! FADE CAN NOW EITHER BE FADE_IN OR FADE_OUT**_
 
 The page contains a comprehensive list of all triggers, along with a short descriptions of what they are, which versions of the game you can find them in, and all parameters that they can accept. Any parameter with a * after it is required for that trigger to function correctly
 
