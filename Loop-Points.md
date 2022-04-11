@@ -55,4 +55,4 @@ max: The time in milliseconds that the song has to pass for the loop to run
 
 ## Cool Use Cases
 
-It _is_ possible to set a min loop value higher than a max. This allows you to skip a section of a song, rather than looping over it. This can be used to start a song at a specified point, rather than starting it from the beginning by setting a max value of 0 and a min value of wherever you want the song to start at. An in depth use case of this can be seen with the complex example.
+It _is_ possible to set a min loop value higher than a max. This allows you to skip a section of a song, rather than looping over it. This can be used to start a song at a specified point, rather than starting it from the beginning by setting a max value of 0 and a min value of wherever you want the song to start at. An in depth use case of this can be seen with the [complex example](https://github.com/TheComputerizer/Music-Triggers/wiki/A-Complex-Example).
