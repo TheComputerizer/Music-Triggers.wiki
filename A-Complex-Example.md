@@ -31,6 +31,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 [[bosssong]]
 	[[bosssong.trigger]]
 		name = "mob"
+		level = "1"
 		resource_name = "Ender Dragon"
 		detection_range = "2000"
 		identifier = "BS2"
@@ -50,6 +51,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 [[bosssong]]
 	[[bosssong.trigger]]
 		name = "mob"
+		level = "1"
 		resource_name = "Ender Dragon"
 		detection_range = "2000"
 		identifier = "BS3"
@@ -69,6 +71,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 [[bosssong]]
 	[[bosssong.trigger]]
 		name = "mob"
+		level = "1"
 		resource_name = "Ender Dragon"
 		detection_range = "2000"
 		identifier = "BS4"
@@ -110,6 +113,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 [[bosssong]]
 	[[bosssong.trigger]]
 		name = "mob"
+		level = "1"
 		resource_name = "Ender Dragon"
 		detection_range = "2000"
 		identifier = "BSong"
