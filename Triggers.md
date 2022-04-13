@@ -1779,3 +1779,155 @@ time_switch: If true, the time parameter will only be in effect when the trigger
 remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
+
+## Acidrain
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather)
+
+Versions: `1.16.5`
+
+Description: `Plays during acid rain`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
+## Blizzard
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather)
+
+Versions: `1.16.5`
+
+Description: `Plays during a blizzard`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
+## Cloudy
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather)
+
+Versions: `1.16.5`
+
+Description: `Plays when it is cloudy`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
+## Lightrain
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather)
+
+Versions: `1.16.5`
+
+Description: `Plays during a light rain`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
