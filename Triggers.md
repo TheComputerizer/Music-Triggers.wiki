@@ -1650,3 +1650,132 @@ time_switch: If true, the time parameter will only be in effect when the trigger
 remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
+
+## Tornado
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes)
+
+Versions: `1.12.2`
+
+Description: `Plays during a tornado`
+
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+level: The intensity level the tornado must be at or above
+(Accepts any integer value between 1-5)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+detection_range: The block range that the tornado must be within for the trigger to activate
+(Accepts any positive integer value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
+## Hurricane
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes)
+
+Versions: `1.12.2`
+
+Description: `Plays during a hurricane`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+detection_range: The block range that the hurricane must be within for the trigger to activate
+(Accepts any positive integer value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
+## Sandstorm
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes)
+
+Versions: `1.12.2`
+
+Description: `Plays during a sandstorm`
+
+Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value at or above -100)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+detection_range: The block range that the sandstorm must be within for the trigger to activate
+(Accepts any positive integer value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
