@@ -1319,7 +1319,7 @@ remove_inactive_playable: If true, this trigger will get removed from the trigge
 
 ## Gamestage
 
-Requires: `[Gamestages](https://www.curseforge.com/minecraft/mc-mods/game-stages)`
+Requires: [Gamestages](https://www.curseforge.com/minecraft/mc-mods/game-stages)
 
 Versions: `1.12.2, 1.16.5`
 
@@ -1366,7 +1366,7 @@ remove_inactive_playable: If true, this trigger will get removed from the trigge
 
 ## Bloodmoon
 
-Requires: `[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon), [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx), or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials)`
+Requires: [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon), [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx), or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials)
 
 Versions: `1.12.2, 1.16.5`
 
