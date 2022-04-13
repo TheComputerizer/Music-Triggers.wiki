@@ -1,5 +1,7 @@
 This page contains a comprehensive list of all triggers, along with a short descriptions of what they are, which versions of the game you can find them in, and all parameters that they can accept. Any parameter with a * after it is required for that trigger to function correctly
 
+All `resource_name` parameters (with the exception of the one in the gamestage trigger) can be lists separated by `;`. Elements on the list will be treated as a logical OR, meaning the parameter would pass when anything on the list can trigger it.
+
 [The Identifier System](https://github.com/TheComputerizer/Music-Triggers/wiki/Identifier-System)
 
 ## Menu
@@ -959,9 +961,11 @@ operator: A logical operator to determine how the trigger should get checked
 
 resource_name: The name or id of the mob.
 (Accepts any string value)
-Special Case: If resource_name is set to MOB it will be count any hostile mob
-Special Case: If resource_name is set to BOSS the trigger will check if there is a boss bar visible on the screen.
+Special Case: If resource_name is set to MOB it will be count any hostile mob.
+     If this is a list, the first element must be MOB and any others listed will be blacklisted from activating the trigger
+Special Case #2: If resource_name is set to BOSS the trigger will check if there is a boss bar visible on the screen.
      Only the health, horde_health_percentage, victory, and victory_id parameters will be checked for mobs in this case.
+     If this is a list, the first element must be BOSS and any others listed will be treated the same as any other resource_name list
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
