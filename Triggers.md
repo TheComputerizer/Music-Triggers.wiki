@@ -214,7 +214,7 @@ operator: A logical operator to determine how the trigger should get checked
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
 
-is_undergound: If false, the trigger will check if the player is above the specified y level and the sky restriction is removed
+is_underground: If false, the trigger will check if the player is above the specified y level and the sky restriction is removed
 (Accepts true/false)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
