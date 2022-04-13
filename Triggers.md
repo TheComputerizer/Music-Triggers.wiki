@@ -1,6 +1,4 @@
-_**THIS PAGE IS STILL A WIP! FADE CAN NOW EITHER BE FADE_IN OR FADE_OUT**_
-
-The page contains a comprehensive list of all triggers, along with a short descriptions of what they are, which versions of the game you can find them in, and all parameters that they can accept. Any parameter with a * after it is required for that trigger to function correctly
+This page contains a comprehensive list of all triggers, along with a short descriptions of what they are, which versions of the game you can find them in, and all parameters that they can accept. Any parameter with a * after it is required for that trigger to function correctly
 
 [The Identifier System](https://github.com/TheComputerizer/Music-Triggers/wiki/Identifier-System)
 
@@ -19,9 +17,12 @@ Versions: `All`
 
 Description: `Plays when no other trigger can be played. This cannot be combined with any other trigger` 
 
-Parameters: `fade, delay`
+Parameters: `fade_in, fade_out, delay`
 ```
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -35,12 +36,15 @@ Versions: `All`
 
 Description: `Plays when the world is on the correct difficulty` 
 
-Parameters: `priority, fade, level*, time, delay, operator, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 level: The difficulty level
@@ -67,6 +71,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -76,12 +83,15 @@ Versions: `All`
 
 Description: `Plays when the time of day is in the specified range` 
 
-Parameters: `priority, fade, time, delay, operator, start*, identifier*, phase, end, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, start*, identifier*, phase, end, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -91,7 +101,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 start: When the trigger should activate. Note that the string values automatically set the end to the correct place.
 (Accepts day, night, sunset, sunrise, or any number 0-24)
@@ -118,6 +128,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -127,12 +140,15 @@ Versions: `All`
 
 Description: `Plays when the light level is under the specified amount` 
 
-Parameters: `priority, fade, level*, time, delay, operator, identifier*, sky_light, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, sky_light, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 level: The light level to check for
@@ -145,7 +161,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -158,6 +174,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -167,12 +186,15 @@ Versions: `All`
 
 Description: `Plays when the player is under the specified y level and there is no sky above` 
 
-Parameters: `priority, fade, level*, time, delay, operator, identifier*, is_underground, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_underground, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 level: The y level to check for
@@ -185,7 +207,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -198,6 +220,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -207,12 +232,15 @@ Versions: `All`
 
 Description: `Plays when it is raining` 
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -222,12 +250,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -237,12 +268,15 @@ Versions: `All`
 
 Description: `Plays when it is thundering` 
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -252,12 +286,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -267,12 +304,15 @@ Versions: `All`
 
 Description: `Plays when it is snowing at the player's position` 
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -282,12 +322,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -297,12 +340,15 @@ Versions: `All`
 
 Description: `Plays when the player's health falls below the specified percentage` 
 
-Parameters: `priority, fade, level, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 level: The percentage of health to check for
@@ -315,12 +361,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -331,12 +380,15 @@ Versions: `All`
 
 Description: `Plays when the player is dead` 
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -346,12 +398,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -362,12 +417,15 @@ Versions: `All`
 
 Description: `Plays when the player's gamemode is set to creative` 
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -377,12 +435,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -393,12 +454,15 @@ Versions: `All`
 
 Description: `Plays when the player's gamemode is set to spectator`
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -408,12 +472,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -423,12 +490,15 @@ Versions: `All`
 
 Description: `Plays when the player is riding an entity. Allows particular mobs to be specified`
 
-Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -438,7 +508,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The name or id of the mob that should be ridden. Do not include this if you want the trigger to work with any mob.
 (Accepts any string value)
@@ -451,6 +521,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -460,12 +533,15 @@ Versions: `All`
 
 Description: `Plays when there is a player owned entity within 16 blocks of the player's position`
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -475,12 +551,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -491,12 +570,15 @@ Versions: `All`
 
 Description: `Plays when the player is underwater`
 
-Parameters: `priority, fade, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -506,12 +588,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -522,12 +607,15 @@ Versions: `All`
 
 Description: `Plays when the player is flying on an elytra`
 
-Parameters: `priority, fade, time, delay, operator, start, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, start, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -537,7 +625,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 start: The number of ticks the player needs to be flying for before the trigger can activate
 (Accepts any positive integer value)
@@ -546,6 +634,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -556,12 +647,15 @@ Versions: `All`
 
 Description: `Plays when the player is fishing`
 
-Parameters: `priority, fade, time, delay, operator, start, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, start, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -571,7 +665,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 start: The number of ticks the player needs to be fishing for before the trigger can activate
 (Accepts any positive integer value)
@@ -580,6 +674,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -590,12 +687,15 @@ Versions: `All`
 
 Description: `Plays when the player's air is below the threshold`
 
-Parameters: `priority, fade, level*, time, delay, operator, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -608,12 +708,15 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -624,12 +727,15 @@ Versions: `All`
 
 Description: `Plays when the player is within the specified range of their respawn location`
 
-Parameters: `priority, fade, time, delay, operator, detection_range, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -639,7 +745,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 detection_range: The max distance from the respawn position that the trigger will be active for. The default value is 16
 (Accepts any positive integer value)
@@ -648,6 +754,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -658,12 +767,15 @@ Versions: `All`
 
 Description: `Plays when the player is in the correct dimension`
 
-Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -673,7 +785,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The id of the dimension. This can be regexed in 1.16+ where dimension ids are strings.
 (Accepts any integer value for 1.12.2 or any string value for 1.16+)
@@ -686,6 +798,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -695,12 +810,15 @@ Versions: `All`
 
 Description: `Plays when the player is in the correct biome`
 
-Parameters: `priority, fade, time, delay, operator, resource_name, identifier*, biome_category, rain_type, biome_temperature, biome_cold, biome_rainfall, biome_rainfall_higher, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name, identifier*, biome_category, rain_type, biome_temperature, biome_cold, biome_rainfall, biome_rainfall_higher, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -710,7 +828,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The id of the biome. This can be regexed.
 (Accepts any string value)
@@ -760,6 +878,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 *Only one of `resource_name`, `biome_category`, `rain_type`, `biome_temperature`, or `biome_rainfall` needs to be set. The ones that are not set will automatically pass.
 
@@ -770,12 +891,15 @@ Versions: `All`
 
 Description: `Plays when the player is in the bounding box of the correct structure`
 
-Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -785,7 +909,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The id of the structure.
 (Accepts any string value)
@@ -798,6 +922,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -807,12 +934,15 @@ Versions: `All`
 
 Description: `Plays when there are enough mobs in range that meet the parameters set. This trigger can also be used for bosses and hordes`
 
-Parameters: `priority, fade, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 level: The number of number that need to meet the set parameters for the trigger to activate
@@ -825,7 +955,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The name or id of the mob.
 (Accepts any string value)
@@ -871,6 +1001,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -880,12 +1013,15 @@ Versions: `All`
 
 Description: `Plays after a mob or pvp trigger after all opponents have been killed`
 
-Parameters: `priority, fade, time, delay, operator, identifier*, victory_id*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, identifier*, victory_id*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -895,7 +1031,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -908,6 +1044,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -917,12 +1056,15 @@ Versions: `All`
 
 Description: `Plays when the correct gui screen is active`
 
-Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -932,7 +1074,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The name of the gui to activate the trigger. This can be regexed.
 (Accepts any String value)
@@ -946,6 +1088,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -955,12 +1100,15 @@ Versions: `All`
 
 Description: `Plays when the player has the correct effect active`
 
-Parameters: `priority, fade, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -970,7 +1118,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 resource_name: The name of the effect to activate the trigger. This can be regexed.
 (Accepts any String value)
@@ -983,6 +1131,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -992,12 +1143,15 @@ Versions: `All`
 
 Description: `Plays when the player is within the bounds of the set coordinates`
 
-Parameters: `priority, fade, time, delay, operator, zone*, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, zone*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -1007,7 +1161,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 zone: The coordinate bounds the player must be in for the trigger to be active.
 The zone parameter should be formatted as follows within the config file, where 0 can be replaced by your desired coordinates. Alternatively, just use the in game gui to set it.
@@ -1027,6 +1181,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 ## PVP
@@ -1035,12 +1192,15 @@ Versions: `All`
 
 Description: `Plays when the player is fighting with another player`
 
-Parameters: `priority, fade, time, delay, operator, identifier*, victory_id, victory_timeout, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, operator, identifier*, victory_id, victory_timeout, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -1050,7 +1210,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -1066,6 +1226,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
 (Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
 ```
 
 
@@ -1075,12 +1238,15 @@ Versions: `All`
 
 Description: `Plays when the player gets an advancement. Can be set to specific advancements`
 
-Parameters: `priority, fade, time, delay, advancement, operator, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, time, delay, advancement, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -1093,7 +1259,7 @@ advancement: The name of the the advancement required to activate the trigger. T
 (Accepts any string value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -1102,6 +1268,9 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
 
@@ -1112,12 +1281,15 @@ Versions: `1.16+`
 
 Description: `Plays when during a raid`
 
-Parameters: `priority, fade, level, time, delay, operator, identifier*, is_instantiated, time_switch`
+Parameters: `priority, fade_in, fade_out, level, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
 
-fade: The number of ticks it takes the song from the previous trigger to fade out
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
@@ -1130,7 +1302,7 @@ time: The number of ticks the trigger will still be allowed to play after it is 
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
-(Accepts and/not)
+(Accepts and/not/instantiated)
 
 identifier: A unique string to identify an instance of a trigger
 (Accepts any string value)
@@ -1139,5 +1311,8 @@ is_instantiated: If true, the song which uses the instance of the trigger will n
 (Accepts true/false)
 
 time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
 (Accepts true/false)
 ```
