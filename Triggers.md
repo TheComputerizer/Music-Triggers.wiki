@@ -572,7 +572,7 @@ Versions: `All`
 
 Description: `Plays when the player is underwater`
 
-Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
+Parameters: `priority, fade_in, fade_out, time, delay, start, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value at or above -100)
@@ -587,6 +587,9 @@ delay: The number of ticks of silence after one song ends before the next one fr
 (Accepts any positive integer value)
 
 time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+start: The number of ticks the player has to be underwater for the trigger to activate
 (Accepts any positive integer value)
 
 operator: A logical operator to determine how the trigger should get checked
