@@ -10,7 +10,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 #will keep unwanted trigger instances from playing.
 
 [[bosssong]]
-	[[bosssong.trigger]]
+	[bosssong.trigger]
 		name = "biome"
 		resource_name = "abcdefghijklmnopqrstuvwxyz"
 		identifier = "blocker"
@@ -37,7 +37,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 		identifier = "BS2"
 		priority = "2"
 		health = "70"
-		victory_true = "true"
+		victory = "true"
 		victory_id = "8055"
 	[[bosssong.trigger]]
 		name = "biome"
@@ -57,7 +57,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 		identifier = "BS3"
 		priority = "3"
 		health = "50"
-		victory_true = "true"
+		victory = "true"
 		victory_id = "8055"
 	[[bosssong.trigger]]
 		name = "biome"
@@ -77,7 +77,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 		identifier = "BS4"
 		priority = "4"
 		health = "20"
-		victory_true = "true"
+		victory = "true"
 		victory_id = "8055"
 	[[bosssong.trigger]]
 		name = "biome"
@@ -108,7 +108,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 #	Actual Trigger		#
 #################################
 #The bosssong.loop will work as the first phase.
-#the intro is definied by the bosssong.loop's min value
+#the intro is defined by the bosssong.loop's min value
 
 [[bosssong]]
 	[[bosssong.trigger]]
@@ -118,7 +118,7 @@ Here is an in depth example written by `Sirom#0219` from the [Discord server](ht
 		detection_range = "2000"
 		identifier = "BSong"
 		priority = "1"
-		victory_true = "true"
+		victory = "true"
 		victory_id = "8055"
 	[bosssong.link]
 		default = ["mob-BSong"]
