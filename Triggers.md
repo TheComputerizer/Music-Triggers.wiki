@@ -939,7 +939,7 @@ Versions: `All`
 
 Description: `Plays when there are enough mobs in range that meet the parameters set. This trigger can also be used for bosses and hordes`
 
-Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, is_instantiated, time_switch, remove_inactive_playable`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, mob_champion, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value)
@@ -1001,6 +1001,9 @@ victory_timeout: The number of ticks after the trigger is no longer activate to 
 (Accepts any positive integer value)
 
 mob_nbt: The nbt data of the mob must contain the set key
+(Accepts any string value)
+
+mob_champion: REQUIRES THE MOD CHAMPIONS TO BE INSTALLED. The mob must have a champion name matching the one set
 (Accepts any string value)
 
 is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
