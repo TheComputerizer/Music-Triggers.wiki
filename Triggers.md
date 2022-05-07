@@ -41,7 +41,7 @@ Description: `Plays when the world is on the correct difficulty`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -88,7 +88,7 @@ Description: `Plays when the time of day is in the specified range`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, start*, identifier*, phase, end, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -145,7 +145,7 @@ Description: `Plays when the light level is under the specified amount`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, sky_light, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -191,7 +191,7 @@ Description: `Plays when the player is under the specified y level and there is 
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_underground, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -237,7 +237,7 @@ Description: `Plays when it is raining`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -273,7 +273,7 @@ Description: `Plays when it is thundering`
 Parameters: `priority, fade_in, fade_out time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -309,7 +309,7 @@ Description: `Plays when it is snowing at the player's position`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -345,7 +345,7 @@ Description: `Plays when the player's health falls below the specified percentag
 Parameters: `priority, fade_in, fade_out, level, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -385,7 +385,7 @@ Description: `Plays when the player is dead`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -422,7 +422,7 @@ Description: `Plays when the player's gamemode is set to creative`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -459,7 +459,7 @@ Description: `Plays when the player's gamemode is set to spectator`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -495,7 +495,7 @@ Description: `Plays when the player is riding an entity. Allows particular mobs 
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -538,7 +538,7 @@ Description: `Plays when there is a player owned entity within 16 blocks of the 
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -575,7 +575,7 @@ Description: `Plays when the player is underwater`
 Parameters: `priority, fade_in, fade_out, time, delay, start, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -615,7 +615,7 @@ Description: `Plays when the player is flying on an elytra`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, start, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -655,7 +655,7 @@ Description: `Plays when the player is fishing`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, start, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -695,7 +695,7 @@ Description: `Plays when the player's air is below the threshold`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -735,7 +735,7 @@ Description: `Plays when the player is within the specified range of their respa
 Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -775,7 +775,7 @@ Description: `Plays when the player is in the correct dimension`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -818,7 +818,7 @@ Description: `Plays when the player is in the correct biome`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name, identifier*, biome_category, rain_type, biome_temperature, biome_cold, biome_rainfall, biome_rainfall_higher, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -899,7 +899,7 @@ Description: `Plays when the player is in the bounding box of the correct struct
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -942,7 +942,7 @@ Description: `Plays when there are enough mobs in range that meet the parameters
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1023,7 +1023,7 @@ Description: `Plays after a mob or pvp trigger after all opponents have been kil
 Parameters: `priority, fade_in, fade_out, time, delay, operator, identifier*, victory_id*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1066,7 +1066,7 @@ Description: `Plays when the correct gui screen is active`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1110,7 +1110,7 @@ Description: `Plays when the player has the correct effect active`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1153,7 +1153,7 @@ Description: `Plays when the player is within the bounds of the set coordinates`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, zone*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1202,7 +1202,7 @@ Description: `Plays when the player is fighting with another player`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, identifier*, victory_id, victory_timeout, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1248,7 +1248,7 @@ Description: `Plays when the player gets an advancement. Can be set to specific 
 Parameters: `priority, fade_in, fade_out, time, delay, advancement, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1291,7 +1291,7 @@ Description: `Plays when during a raid`
 Parameters: `priority, fade_in, fade_out, level, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1335,7 +1335,7 @@ Description: `Plays when a gamestage is active`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, whitelist, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1382,7 +1382,7 @@ Description: `Plays during a bloodmoon`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1420,7 +1420,7 @@ Description: `Plays during a harvestmoon`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1458,7 +1458,7 @@ Description: `Plays when stars are falling more frequently`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1496,7 +1496,7 @@ Description: `Plays during a bluemoon`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1534,7 +1534,7 @@ Description: `Plays during a custom moon`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1578,7 +1578,7 @@ Description: `Plays during a rain intensity is above a certain point`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1622,7 +1622,7 @@ Description: `Plays during a certain season`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1669,7 +1669,7 @@ Description: `Plays during a tornado`
 Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, identifier*, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1716,7 +1716,7 @@ Description: `Plays during a hurricane`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1757,7 +1757,7 @@ Description: `Plays during a sandstorm`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, detection_range*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1798,7 +1798,7 @@ Description: `Plays during acid rain`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1836,7 +1836,7 @@ Description: `Plays during a blizzard`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1874,7 +1874,7 @@ Description: `Plays when it is cloudy`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
@@ -1912,7 +1912,7 @@ Description: `Plays during a light rain`
 Parameters: `priority, fade_in, fade_out, time, delay, operator, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
-(Accepts any integer value at or above -100)
+(Accepts any integer value)
 
 fade_in: The number of ticks it takes the trigger to fade in
 (Accepts any positive integer value)
