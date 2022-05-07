@@ -1281,6 +1281,51 @@ remove_inactive_playable: If true, this trigger will get removed from the trigge
 (Accepts true/false)
 ```
 
+## Statistic
+
+Versions: `All`
+
+Description: `Plays when the specified stat is higher than the specified level`
+
+Parameters: `priority, level*, fade_in, fade_out, time, delay, operator, resource_name*, identifier*, is_instantiated, time_switch, remove_inactive_playable`
+```
+priority: The priority number.
+(Accepts any integer value)
+
+level: The number that the stat must be above
+(Accepts any integer value)
+
+fade_in: The number of ticks it takes the trigger to fade in
+(Accepts any positive integer value)
+
+fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
+(Accepts any positive integer value)
+
+delay: The number of ticks of silence after one song ends before the next one from the pool is played
+(Accepts any positive integer value)
+
+time: The number of ticks the trigger will still be allowed to play after it is not active anymore
+(Accepts any positive integer value)
+
+operator: A logical operator to determine how the trigger should get checked
+(Accepts and/not/instantiated)
+
+resource_name: The name of the desired stat. Can be regexed
+(Accepts any String value)
+
+identifier: A unique string to identify an instance of a trigger
+(Accepts any string value)
+
+is_instantiated: If true, the song which uses the instance of the trigger will not be added to the trigger
+(Accepts true/false)
+
+time_switch: If true, the time parameter will only be in effect when the trigger is active and playing
+(Accepts true/false)
+
+remove_inactive_playable: If true, this trigger will get removed from the trigger mappings if it is playable but inactive
+(Accepts true/false)
+```
+
 
 ## Raid
 
