@@ -1023,7 +1023,7 @@ Versions: `All`
 
 Description: `Plays after a mob or pvp trigger after all opponents have been killed`
 
-Parameters: `priority, fade_in, fade_out, time, delay, operator, identifier*, victory_id*, is_instantiated, time_switch, remove_inactive_playable`
+Parameters: `priority, fade_in, fade_out, time*, delay, operator, identifier*, victory_id*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value)
@@ -1248,7 +1248,7 @@ Versions: `All`
 
 Description: `Plays when the player gets an advancement. Can be set to specific advancements`
 
-Parameters: `priority, fade_in, fade_out, time, delay, advancement, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
+Parameters: `priority, fade_in, fade_out, time*, delay, advancement, operator, identifier*, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value)
