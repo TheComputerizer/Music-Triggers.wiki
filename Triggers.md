@@ -939,7 +939,7 @@ Versions: `All`
 
 Description: `Plays when there are enough mobs in range that meet the parameters set. This trigger can also be used for bosses and hordes`
 
-Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targetting, horde_targetting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, mob_champion, is_instantiated, time_switch, remove_inactive_playable`
+Parameters: `priority, fade_in, fade_out, level*, time, delay, operator, resource_name*, identifier*, detection range, mob_targeting, horde_targeting_percentage, health, horde_health_percentage, victory, victory_id, infernal, victory_timeout, mob_nbt, mob_champion, is_instantiated, time_switch, remove_inactive_playable`
 ```
 priority: The priority number.
 (Accepts any integer value)
@@ -976,10 +976,10 @@ identifier: A unique string to identify an instance of a trigger
 detection_range: The range in which to check for mobs. The default is 16.
 (Accepts any positive integer value)
 
-mob_targetting: If true, the mob must be targeting the player.
+mob_targeting: If true, the mob must be targeting the player.
 (Accepts true/false)
 
-horde_targetting_percentage: The percentage of the level set of mobs that need to be targeting the player for the trigger to activate
+horde_targeting_percentage: The percentage of the level set of mobs that need to be targeting the player for the trigger to activate
 (Accepts any integer value between 0-100)
 
 health: The health percentage of the mob must be at or below the value set
