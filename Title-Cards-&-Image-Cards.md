@@ -107,6 +107,6 @@ delay: The number of image ticks in between each frame
 split: Only applies to images with attached png.mcmeta files. The pixel height of each individual frame
 (Accepts any positive integer value)
 
-frames_skipped: Only applies to mp4 files. The number of frames to skip when breaking down an mp4 file. Setting this under 3 is not a generally not a good idea
+frames_skipped: Only applies to mp4 files. The number of frames to skip when breaking down an mp4 file. Setting this under 3 is generally not a good idea
 (Accepts any positive integer value)
 ```
