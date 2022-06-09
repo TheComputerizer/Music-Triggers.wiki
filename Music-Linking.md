@@ -43,7 +43,7 @@ These are the parameters that can be attached to a linked song: `song`, `pitch`,
 
 ```
 song: The name of the song to play when activated
-(Accepts any string
+(Accepts any string)
 
 pitch: Can be used to change the pitch of the linked song
 (Accepts any decimal value between 0.5 and 1.5)
