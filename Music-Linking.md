@@ -57,7 +57,7 @@ fade_in: The number ticks it takes the linked song to fade in
 fade_out: The number ticks it takes the linked song to fade out
 (Accepts any positive integer)
 
-triggers: The list of triggers that must be active for the linked song to activate
+name: The list of triggers that must be active for the linked song to activate
 (Accepts an array of strings)
 ```
 
