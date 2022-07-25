@@ -950,7 +950,7 @@ fade_in: The number of ticks it takes the trigger to fade in
 fade_out: The number of ticks it takes the trigger to fade out when it is no longer active
 (Accepts any positive integer value)
 
-level: The number of number that need to meet the set parameters for the trigger to activate
+level: The number of mobs that need to meet the set parameters for the trigger to activate
 (Accepts any positive integer value)
 
 delay: The number of ticks of silence after one song ends before the next one from the pool is played
