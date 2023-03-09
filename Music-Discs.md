@@ -1,3 +1,0 @@
-As long as you have `registerDiscs` set to true in the registration config, this mod will register a music disc for all songs mentioned in the main config file. All music discs are obtainable in survival by inputting a blank record into a music recorder. After a short, randomized delay there will be an audible cue and it will record the song onto the blank record, transforming it into a music disc that is able to played at a jukebox.
-
-Menu song discs can be obtained in a similar way, but you must use input a previously transcribed disc back into the music recorder to do so. It will randomly choose a song from your pool of menu songs like this
