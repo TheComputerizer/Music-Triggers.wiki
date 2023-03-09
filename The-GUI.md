@@ -1,7 +1,0 @@
-5.0 also introduced an in game GUI to help with learning the new TOML format and for people who do not want to keep switching tabs and reloading. By default, you can open the GUI with the `R` key, but the binding for that can be changed. 
-
-The most important thing about the GUI is the reload button. This makes it so that if you make text based changes to the actual config file, you do not have to restart your game and can simply reload your resources. If you have Music Discs active, they will get updated once you restart your game.
-
-The information flow of the GUI follows what is mentioned in [the basics](https://github.com/TheComputerizer/Music-Triggers/wiki/The-Basics) page of song -> information & triggers -> trigger information. You add or edit a song, edit the information, then add or edit a trigger. All edits made within the GUI are saved as you navigate through the various menus and can be written to the main config file by hitting "Apply All Changes" on the main screen. This will reload and apply your changes automatically.
-
-When navigating the GUI, when you click on something within a list it will either bring you to a new page or select the element. You can edit selected elements by backspacing and typing directly from the keyboard.
