@@ -75,7 +75,7 @@ In the case of Music Triggers, this is most prevalent to when complex triggers a
 
 ### Variables
 
-Variables are what gets considered as a [parameter](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite#parameters). In the context the TOML format, it is the name of parameter and then `=` and then the variable. As dates are not used in the context of Music Triggers, the parameter types you should be familiar with are integers, decimal numbers, boolean values (true/false), string values, and lists. Numbers and boolean values can be input as is, but strings need to be surrounded by quotation marks (`"`). List values are surrounded by brackets and are not allowed to span across multiple lines. Since Music Triggers does not utilize lists much it assumes all list values are strings and should therefore be in quotes. Below is an example of all the different accepted variable types:
+Variables are what gets considered as a [parameter](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters). In the context the TOML format, it is the name of parameter and then `=` and then the variable. As dates are not used in the context of Music Triggers, the parameter types you should be familiar with are integers, decimal numbers, boolean values (true/false), string values, and lists. Numbers and boolean values can be input as is, but strings need to be surrounded by quotation marks (`"`). List values are surrounded by brackets and are not allowed to span across multiple lines. Since Music Triggers does not utilize lists much it assumes all list values are strings and should therefore be in quotes. Below is an example of all the different accepted variable types:
 
 ```
 [parent]
@@ -232,7 +232,7 @@ All triggers go under a `triggers` table and each trigger is defined by a table 
      [triggers.menu]
 ```
 
-If you want to give the menu trigger some fade and delay values, you just need to add a [variable](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite#variables) with those parameters like so:
+If you want to give the menu trigger some fade and delay values, you just need to add a [variable](https://github.com/TheComputerizer/Music-Triggers/wiki/English#variables) with those parameters like so:
 
 ```
 [triggers]
@@ -242,7 +242,7 @@ If you want to give the menu trigger some fade and delay values, you just need t
           song_delay = "100:200"
 ```
 
-If you want to use a [trigger holder](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite#trigger-holders) like the mob trigger and have 2 different parameter sets, it could look something like this:
+If you want to use a [trigger holder](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) like the mob trigger and have 2 different parameter sets, it could look something like this:
 
 ```
 [triggers]
@@ -277,7 +277,7 @@ Or if you one a song called `other3` to be able to play only when multiple trigg
         triggers = [ "raining" "pet" ]
 ```
 
-In order to reference an instance of a [trigger holder](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite#trigger-holders) you need both the name of the trigger and its identifier parameter in the format of `name-identifier`. For instance, if you were to define a `time` trigger with an identifier of `night` that only plays during the nighttime, and a `dimension` with an identifier of `overworld` that only plays in the overworld and you have a song called `nighttime1` which should only play when both of those are active, it would look like this:
+In order to reference an instance of a [trigger holder](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) you need both the name of the trigger and its identifier parameter in the format of `name-identifier`. For instance, if you were to define a `time` trigger with an identifier of `night` that only plays during the nighttime, and a `dimension` with an identifier of `overworld` that only plays in the overworld and you have a song called `nighttime1` which should only play when both of those are active, it would look like this:
 
 ```
 [songs]
@@ -351,7 +351,7 @@ More text goes here
 
 As the name implies, the commands file allow commands to be attached to trigger configurations so that when the required triggers are all active, the command will be sent to the server to be run.
 
-Each command will go under a `[command]` table. There are 2 parameters commands can accept, being `literal` and `triggers` Check out [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite#toml-files) if you are unsure of how the TOML format works.
+Each command will go under a `[command]` table. There are 2 parameters commands can accept, being `literal` and `triggers` Check out [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/English#toml-files) if you are unsure of how the TOML format works.
 
 ```
 literal: The literal command string. You put the entire command here.
