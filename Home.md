@@ -1,1 +1,1 @@
-[English](https://github.com/TheComputerizer/Music-Triggers/wiki/6.0-wiki-rewrite)
+[English](https://github.com/TheComputerizer/Music-Triggers/wiki/English)
