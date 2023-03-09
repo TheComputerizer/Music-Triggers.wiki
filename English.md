@@ -1,6 +1,4 @@
-_**This page is under construction for 6.0**_
-
-The wiki and all it's pages & redirects were a bit confusing for newer users to find what they wanted. It was also not a great format for translation pages. That is why I decided to rework everything into a single hierarchical page! All necessary information other than the full list of triggers will be organized on this page in a way that makes
+_**THIS PAGE IS UNDER CONSTRUCTION AND NOT FINISHED YET**_
 
 Latest Mod version: `6.0`
 
