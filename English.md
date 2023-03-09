@@ -335,6 +335,18 @@ The accepted universal trigger parameters are `fade_in`, `fade_out`, `start_dela
 
 The accepted universal song parameters are `volume`, `pitch`, `play_once`, and `must_finish`.
 
+## Transitions
+
+Some text goes here
+
+### Title Cards
+
+More text goes here
+
+### Image Cards
+
+More text goes here
+
 ## Commands
 
 As the name implies, the commands file allow commands to be attached to trigger configurations so that when the required triggers are all active, the command will be sent to the server to be run.
@@ -349,6 +361,22 @@ triggers: The list of triggers that must be active to execute the command. Remem
 they are seen in the debug info for this to work correctly
 (accepts an array of strings)
 ```
+
+## Toggles
+
+Some text goes here
+
+## Redirect
+
+Some text goes here
+
+## Jukebox
+
+Some text goes here
+
+# Triggers
+
+Some text goes here
 
 # Miscellaneous Features
 
