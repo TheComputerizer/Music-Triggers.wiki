@@ -1,5 +1,3 @@
-_**THIS PAGE IS UNDER CONSTRUCTION AND NOT FINISHED YET**_
-
 Latest Mod version: `6.0`
 
 # Important Concepts
