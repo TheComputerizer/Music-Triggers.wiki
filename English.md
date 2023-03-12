@@ -709,7 +709,7 @@ Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-w
 
 ### cloudy
 
-Activates during a cloudy
+Activates during a cloudy weather event
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
@@ -718,6 +718,57 @@ Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-w
 ## Trigger Holder List
 
 See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `tornado`, `moon`, and `season`
+
+### difficulty
+
+Activates when the difficulty of the world matches the set level.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `level`
+
+```
+level: The required difficulty level of the current world.
+0 = Peaceful
+1 = Easy
+2 = Normal
+3 = Hard
+4 = hardcore
+```
+
+### time
+
+Activates under specific time, day, and moon conditions.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `time_bundle`, `start_hour`, `end_hour`, `moon_phase`, `lowest_day_number`, `highest_day_number`
+
+Requires: `identifier`, `time_bundle` OR `start_hour`
+
+```
+time_bundle: Preset time bundles for the convenience of not having to figure out how the hours work.
+Accepted values are "day", "night", "sunrise", and "sunset".
+
+start_hour: The hour of the day between 0-24 the trigger can activate. Daytime starts at 0 and nighttime starts at 13.
+Decimal values are accepted.
+
+end_hour: The hour of the day between 0-24 the trigger is no longer active. The default is 3 hours after the start_hour.
+Decimal values are accepted.
+
+moon_phase: The phase of the moon that must be current in the world
+0 = Any moon phase
+1 = Full Moon
+2 = Waning Gibbous
+3 = Last Quarter
+4 = Waning Crescent
+5 = New Moon
+6 = Waxing Crescent
+7 = First Quarter
+8 = Waxing Gibbous
+
+lowest_day_number: The minimum required day number of the world.
+
+highest_day_number: The maximum day number of the world.
+```
 
 # Miscellaneous Features
 
