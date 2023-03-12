@@ -14,7 +14,7 @@ A simple trigger is a trigger that can only accept a few different parameters an
 
 ### Trigger Holders
 
-A trigger holder is a type of trigger that can have sub-triggers. These sub-triggers are denoted by the use of the `identifier` parameter. When defining and instance of a trigger holder it _must_ have an identifier present, or that trigger will fail to load in. Identifiers are completely arbitrary, meaning it does not matter what your identifier is as long as it is some kind of string value. It might be a good idea for it to be associated with what the trigger is trying to accomplish though. Identifiers are also unique to that specific trigger, which means using an identifier that has already been defined by another trigger makes no difference.
+A trigger holder is a type of trigger that can have sub-triggers. These sub-triggers are denoted by the use of the `identifier` parameter. When defining an instance of a trigger holder it _must_ have an identifier present, or that trigger will fail to load in. Identifiers are completely arbitrary, meaning it does not matter what your identifier is as long as it is some kind of string value. It might be a good idea for it to be associated with what the trigger is trying to accomplish though. Identifiers are also unique to that specific trigger, which means using an identifier that has already been defined by another trigger makes no difference.
 
 ## Parameters
 
@@ -498,7 +498,7 @@ priority: The numerical priority of a trigger. In the case of multiple triggers 
 highest priority wins, unless REVERSE_PRIORITY is enabled.
 
 identifier: A unique string used for setting an instance of a trigger holder. See the Trigger Holder section for 
-more information. This be shortened to id in the config and it will still work the same.
+more information. This can be shortened to id in the config and it will still work the same.
 
 fade_in: The number of ticks it takes the first song of the trigger to fade in.
 
