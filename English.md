@@ -856,6 +856,31 @@ biome_rainfall: The amount of precipitation the biome must receive.
 check_higher_rainfall: Reverses the rainfall check so it is the maximum rather than the minimum
 ```
 
+### structure
+
+Activates based on the structure the player is in
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of structure ids where any are allowed to partially match the current structure.
+```
+
+### mob
+
+Activates based on various conditions regarding living entities and bosses around the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`
+
+Requires: `identifier`, `resource_name`, `level`
+
+```
+resource_name: 
+```
+
+
 # Miscellaneous Features
 
 There are a few other features of Music Triggers that don't really fit into any of the other categories, so they will be mentioned here instead
