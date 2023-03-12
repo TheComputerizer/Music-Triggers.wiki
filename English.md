@@ -380,7 +380,7 @@ There are **49** different triggers that can be set and **46** different paramet
 
 ## Parameters
 
-Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, `check_above_level`. Here are what those do:
+Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, and `check_above_level`. Here are what those do:
 
 ```
 priority: The numerical priority of a trigger. In the case of multiple triggers being able to play at once, the 
@@ -480,6 +480,142 @@ check_higher_rainfall: See the biome trigger.
 check_for_sky: See the height trigger.
 
 check_above_level: See the height trigger.
+```
+
+## Simple Trigger List
+
+See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `loading`, `menu`, `generic`, `raining`, `storming`, `snowing`, `lowhp`, `dead`, `creative`, `spectator`, `pet`, `underwater`, `fishing`, `drowning`, `home`, `bloodmoon`, `bluemoon`, `harvestmoon`, `fallingstars`, `hurricane`, `sandstorm`, `acidrain`, `blizzard`, `cloudy`, and `lightrain`.
+
+### loading
+
+Activates while the game is loading before the title screen is shown.
+
+Accepts no parameters on its own, but is still affected by the [universal trigger parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
+
+Requires: NONE
+
+### menu
+
+Activates on the title screen before a world is joined.
+
+Accepts no parameters on its own, but is still affected by the [universal trigger parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
+
+Requires: NONE
+
+### generic
+
+Activates only when there are no other triggers active.
+
+Accepts: `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`
+
+Requires: NONE
+
+### raining
+
+Activates when it is raining.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### storming
+
+Activates when it is thundering
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### snowing
+
+Activates when it is snowing
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### lowhp
+
+Activates when the player is at or below the health threshold.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `level`
+
+```
+level: The current percentage of max health for the player
+```
+
+### dead
+
+Activates when the player is dead.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### creative
+
+Activates when the player is in creative mode.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### spectator
+
+Activates when the player is in spectator mode.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### pet
+
+Activates when there a pet owned by the player within 16 blocks of the player's position.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### underwater
+
+Activates when the player is underwater.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### fishing
+
+Activates when the player is fishing in water.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### drowning
+
+Activates when the player's air level is below the set level.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `level`
+
+```
+level: The air level the player must be at for the trigger to activate. Maximum air level is 300.
+```
+
+### home
+
+Activates when the player is close to their respawn position
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: NONE
+
+```
+detection_range: The range in blocks the player needs to be from their respawn position. The default value is 16 blocks
 ```
 
 # Miscellaneous Features
