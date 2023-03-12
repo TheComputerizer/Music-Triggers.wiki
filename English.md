@@ -344,13 +344,81 @@ The transitions file allows you to attach title cards and image cards to certain
 All title cards go under a `[title]` table. The accepted title card parameters are `triggers`, `titles`, `subtitles`, `title_color`, `subtitle_color`, `play_once`, `vague`, `centered`, `horizontal_alignment`, `vertical_alignment`, `x`, `y`, `scale_x`, `scale_y`, and `subtitle_scale`. Here are what those do:
 
 ```
+triggers: A list of triggers that needs to be active for the title card to run. Remember to format 
+the triggers as how they are seen in the debug info for this to work correctly.
+
+titles: A list of potential titles, where if there is more than a single element one of them will be
+randomly selected.
+
+subtitles: A list of potential subtitles, where if there is more than a single element one of them will be
+randomly selected.
+
+title_color: The text color of the rendered title.
+
+subtitle_color: The text color of the rendered subtitle.
+
+play_once: Determines whether the title card can play once or more than once. Unlike the song parameter, 
+this one is a simple true/false.
+
+vague: If this is true, the set triggers need to be playable, but not necessarily active.
+
+centered: Determines whether the text is centralized or left aligned at the set position.
+
+horizontal_alignment: Determines the default horizontal alignment of the text before the x parameter is applied.
+Accepts "left", "center", or "right".
+
+vertical_alignment: Determines the default vertical alignment of the text before the y parameter is applied.
+Accepts "top", "center", or "bottom".
+
+x: The horizontal position offset of the text, where positive values move it to the right and negative values
+move it to the left.
+
+y: The vertical position offset of the text, where positive values move it down and negative values move it up.
+
+scale_x: The horizontal scaling of the text, where the default is 1 (100%)
+
+scale_y: The vertical scaling of the text, where the default is 1 (100%)
+
+subtitle_scale: The scale of the subtitle in reference to the title, where the default is 0.75 (75%)
 ```
 
 ### Image Cards
 
-All image cards go under an `[image]` table. The accepted image card parameters are `triggers`, `name`, `time`, `fade_in`, `fade_out`, `opacity`, `scale_x`, `scale_y`, `horizontal_alignment`, `vertical_alignment`, `play_once`, and `vague`. Here are what those do:
+All image cards go under an `[image]` table. The accepted image card parameters are `triggers`, `name`, `time`, `fade_in`, `fade_out`, `opacity`, `scale_x`, `scale_y`, `horizontal_alignment`, `vertical_alignment`, `x`, `y`, `play_once`, and `vague`. Here are what those do:
 
 ```
+triggers: A list of triggers that needs to be active for the image card to run. Remember to format 
+the triggers as how they are seen in the debug info for this to work correctly.
+
+name: The name of the image file including the extension
+
+time: The number of ticks the image will be rendered for.
+
+fade_in: The number of ticks it takes the image to fade into the set opacity value.
+
+fade_out: The number of ticks it takes the image to fade out.
+
+opacity: The opacity of the image, where 1 (100%) pertains to the maximum alpha value.
+
+scale_x: The horizontal scaling of the image, where the default is 1 (100%)
+
+scale_y: The vertical scaling of the image, where the default is 1 (100%)
+
+horizontal_alignment: Determines the default horizontal alignment of the image before the x parameter is applied.
+Accepts "left", "center", or "right".
+
+vertical_alignment: Determines the default vertical alignment of the image before the y parameter is applied.
+Accepts "top", "center", or "bottom".
+
+x: The horizontal position offset of the image, where positive values move it to the right and negative values
+move it to the left.
+
+y: The vertical position offset of the image, where positive values move it down and negative values move it up.
+
+play_once: Determines whether the image card can play once or more than once. Unlike the song parameter, 
+this one is a simple true/false.
+
+vague: If this is true, the set triggers need to be playable, but not necessarily active.
 ```
 
 ## Commands
