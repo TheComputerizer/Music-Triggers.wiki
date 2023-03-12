@@ -337,34 +337,66 @@ The accepted universal song parameters are `volume`, `pitch`, `play_once`, and `
 
 ## Transitions
 
-Some text goes here
+The transitions file allows you to attach title cards and image cards to certain trigger configurations so that when the required triggers are all active, some text or an image is rendered to the screen.
 
 ### Title Cards
 
-More text goes here
+All title cards go under a `[title]` table. The accepted title card parameters are `triggers`, `titles`, `subtitles`, `title_color`, `subtitle_color`, `play_once`, `vague`, `centered`, `horizontal_alignment`, `vertical_alignment`, `x`, `y`, `scale_x`, `scale_y`, and `subtitle_scale`. Here are what those do:
+
+```
+```
 
 ### Image Cards
 
-More text goes here
+All image cards go under an `[image]` table. The accepted image card parameters are `triggers`, `name`, `time`, `fade_in`, `fade_out`, `opacity`, `scale_x`, `scale_y`, `horizontal_alignment`, `vertical_alignment`, `play_once`, and `vague`. Here are what those do:
+
+```
+```
 
 ## Commands
 
 As the name implies, the commands file allow commands to be attached to trigger configurations so that when the required triggers are all active, the command will be sent to the server to be run.
 
-Each command will go under a `[command]` table. There are 2 parameters commands can accept, being `literal` and `triggers` Check out [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/English#toml-files) if you are unsure of how the TOML format works.
+Each command will go under a `[command]` table. There are 2 parameters commands can accept, being `literal` and `triggers`
 
 ```
 literal: The literal command string. You put the entire command here.
-(accepts any String value)
 
 triggers: The list of triggers that must be active to execute the command. Remember to format the triggers as how 
 they are seen in the debug info for this to work correctly
-(accepts an array of strings)
 ```
 
 ## Toggles
 
-Some text goes here
+The toggles file allows you to dynamically activate and deactivate triggers based on other triggers playing. Each toggle will go under a `[toggle]` table, in which each toggle table can have up to 3 `[to]` and 3 `[from]` child tables.
+
+### To
+
+Each `[to]` child table must contain both a `condition` and a `triggers` parameter.
+
+```
+condition: The status that all triggers listed will be set to after the toggle is run.
+Accepts "true", "false", or "switch" where switch inverts condition of each trigger.
+
+triggers: A list of all triggers that will be affected by this particular "to" condition. Remember to format 
+the triggers as how they are seen in the debug info for this to work correctly
+```
+
+### From
+
+Each `[from]` child table must contain both a `condition` and a `triggers` parameter and may contain a `play_once` parameter.
+
+```
+condition: The type of toggle that is being run for the specified triggers.
+1 = When the triggers are toggled on
+2 = When the triggers are playable
+3 = When the triggers are active
+
+triggers: A list of all triggers that must meet the "from" condition. Remember to format 
+the triggers as how they are seen in the debug info for this to work correctly
+
+play_once: Determines whether the toggle will run once or if it is allowed to run multiple times.
+```
 
 ## Redirect
 
