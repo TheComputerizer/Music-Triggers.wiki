@@ -376,7 +376,19 @@ Some text goes here
 
 # Triggers
 
-Some text goes here
+There are **49** different triggers that can be set and **46** different parameters that can be attached to the various triggers. Different triggers accept and require different parameters. 
+
+## Parameters
+
+Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, `check_above_level`. Here are what those do:
+
+```
+priority: The numerical priority of a trigger. In the case of multiple triggers being able to play at once, the highest priority wins, unless REVERSE_PRIORITY is enabled.
+
+identifier: A unique string used for setting an instance of a trigger holder. See the Trigger Holder section for more information. This be shortened to id in the config and it will still work the same.
+
+fade_in: The number of ticks it takes the first song of the trigger to fade in.
+```
 
 # Miscellaneous Features
 
