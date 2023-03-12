@@ -987,7 +987,7 @@ NYI
 
 Activates when a player gains an advancement
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: `identifier`, `resource_name`
 
@@ -1002,7 +1002,7 @@ the advancement gained by the player.
 
 [CURRENTLY BROKEN] Activates based on a stat value of the player
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: `identifier`, `resource_name`, `level`
 
@@ -1016,7 +1016,7 @@ level: The numerical value of any matching stat must be greater than this
 
 A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: `identifier`
 
@@ -1026,7 +1026,7 @@ Note that this trigger is only really active for 1 tick, so either the persisten
 
 Activates during a raid.
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: (1.16.5+), `identifier`
 
@@ -1038,7 +1038,7 @@ level: The minimum wave number that the raid must reach before the trigger can a
 
 Activates based on whether the player has or does not certain gamestages.
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `is_whitelist`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `is_whitelist`
 
 Requires: [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `resource_name`
 
@@ -1053,12 +1053,55 @@ listed in the resource_name parameter.
 
 Activates based on the current rain strength.
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `is_whitelist`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: [Dynamic Surroundings](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings) (1.12.2, 1.16.5), `identifier`, `level`
 
 ```
 level: The current percentage strength of the rain must be greater than this value
+```
+
+### tornado
+
+Activates if there is a tornado at or above the correct level nearby
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) (1.12.2), `identifier`
+
+```
+level: The current level of the tornado must be at or above this level. 
+Accepts integer values between 0-5
+
+detection_range: The range that will be checked for a tornado. The default value is 16
+```
+
+### moon
+
+Activates during a custom moon event.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5), `identifier`, `resource_name`
+
+```
+resource_name: A list of moon names that the current moon event is allowed to partially match.
+```
+
+### season
+
+Activates during a season
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `level`
+
+```
+level: The current season must be this.
+0 = Spring
+1 = Summer
+2 = Autumn
+3 = Winter
 ```
 
 
