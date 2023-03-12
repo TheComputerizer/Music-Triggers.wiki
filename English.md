@@ -967,16 +967,37 @@ Requires: `identifier`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, 
 
 ```
 zone_min_x: The player's x coordinate must be greater than this value
+
 zone_max_x: The player's x coordinate must be less than this value
+
 zone_min_y: The player's y coordinate must be greater than this value
+
 zone_max_y: The player's y coordinate must be less than this value
+
 zone_min_z: The player's z coordinate must be greater than this value
+
 zone_max_z: The player's z coordinate must be less than this value
 ```
 
 ### pvp
 
 NYI
+
+### advancement
+
+Activates when a player gains an advancement
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`
+
+Requires: `identifier`, `resource_name`
+
+Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
+
+```
+resource_name: A list of advancement names that are allowed to partially match one of the
+the advancement gained by the player.
+```
+
 
 
 # Miscellaneous Features
