@@ -400,11 +400,24 @@ play_once: Determines whether the toggle will run once or if it is allowed to ru
 
 ## Redirect
 
-Some text goes here
+The redirect file is a special config file that allows you to assign song names to sounds registered to the vanilla sound engine and external URLs for streaming audio.
+
+External audio supports streaming from all of the following places:
+```
+YouTube
+SoundCloud
+Bandcamp
+Vimeo
+Twitch streams
+Yandex Music
+HTTP URLs
+```
+
+The redirect file comes with some instructions when it gets generated, but the basic idea is to do `name = URL` for audio streaming and `name == resource` for referencing sounds registered to the vanilla sound engine, where each entry needs to be on a separate line. You are then able to use the names you defined from the redirect file in the main config file for the channel as is, assuming there are no naming conflicts.
 
 ## Jukebox
 
-Some text goes here
+NYI
 
 # Triggers
 
