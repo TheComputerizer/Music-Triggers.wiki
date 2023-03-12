@@ -615,8 +615,97 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ```
-detection_range: The range in blocks the player needs to be from their respawn position. The default value is 16 blocks
+detection_range: The range in blocks the player needs to be from their respawn position. 
+The default value is 16 blocks
 ```
+
+### bloodmoon
+
+Activates when a bloodmoon is active
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon) (1.12.2), [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2), or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
+
+### bluemoon
+
+Activates when a bluemoon is active
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
+
+### harvestmoon
+
+Activates when a harvestmoon is active
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2) or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
+
+### fallingstars
+
+Activates when stars are falling
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2)
+
+### hurricane
+
+Activates during a hurricane
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) (1.12.2)
+
+```
+detection_range: The range that will be checked for a hurricane. The default value is 16
+```
+
+### sandstorm
+
+Activates during a sandstorm
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) (1.12.2)
+
+```
+detection_range: The range that will be checked for a sandstorm. The default value is 16
+```
+
+### acidrain
+
+Activates when it is acid raining
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### blizzard
+
+Activates during a blizzard
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### lightrain
+
+Activates when it is lightly raining
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### cloudy
+
+Activates during a cloudy
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
 
 # Miscellaneous Features
 
