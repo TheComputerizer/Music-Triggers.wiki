@@ -748,11 +748,11 @@ Requires: `identifier`, `time_bundle` OR `start_hour`
 time_bundle: Preset time bundles for the convenience of not having to figure out how the hours work.
 Accepted values are "day", "night", "sunrise", and "sunset".
 
-start_hour: The hour of the day between 0-24 the trigger can activate. Daytime starts at 0 and nighttime starts at 13.
-Decimal values are accepted.
+start_hour: The hour of the day between 0-24 the trigger can activate. Daytime starts at 0 and nighttime starts 
+at 13. Decimal values are accepted.
 
-end_hour: The hour of the day between 0-24 the trigger is no longer active. The default is 3 hours after the start_hour.
-Decimal values are accepted.
+end_hour: The hour of the day between 0-24 the trigger is no longer active. The default is 3 hours after the 
+start_hour. Decimal values are accepted.
 
 moon_phase: The phase of the moon that must be current in the world
 0 = Any moon phase
