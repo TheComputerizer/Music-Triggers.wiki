@@ -877,7 +877,54 @@ Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song
 Requires: `identifier`, `resource_name`, `level`
 
 ```
-resource_name: 
+level: The number of mobs that must meet the rest of the parameters
+
+resource_name: A list of mob display names or ids within the detection range that must match. If
+the display name is used it has to match exactly, whereas mob ids are allowed to partially match.
+If MOB is included, any hostile will be checked for.
+If BOSS is included, the trigger will check for a boss bar, ignoring the parameters that are not level or
+related to health.
+
+detection_range: The range in blocks around the player that will be checked for mobs that meet the rest
+of the parameters
+
+mob_targeting: If this is true, the mob(s) must be targeting the player.
+
+health: The health percentage of the mob in regards to its max health must be at or under this.
+
+horde_targeting_percentage: Sets a percentage in regards to the number of required mobs that must be
+targeting the player.
+
+horde_health_percentage: Sets a percentage in regards to the number of required mobs that must pass the
+health parameter check.
+
+mob_nbt: Handles various aspects related to the NBT data of the mobs. If you are unfamiliar with how NBT 
+data works, I would avoid using this parameter entirely. With that in mind, there 6 different prefixes 
+to keep note of. These are KEY_PRESENT, VAL_PRESENT, GREATER, LESSER, EQUAL, and INVERT. KEY_PRESENT will 
+check if a tag with a specific key is present and it is a compound tag. VAL_PRESENT will check if a 
+value-based data parameter is present which is not a compound tag. GREATER will check if the referenced 
+numerical NBT value is greater than the given value. LESSER will check if the referenced numerical NBT 
+value is less than the given value. EQUAL is a catch-all parameter that can check if a numerical NBT value 
+is equal to a given one, if a boolean NBT value is equivalent to the given input, or if a string NBT value 
+matches the given input. It can also be used after a GREATER or LESSER check to allow the operation to 
+check for matching values as well. INVERT will check if a boolean NBT value is the opposite of the given 
+value. It can also be used after the KEY_PRESENT, VAL_PRESENT, or EQUAL checks to invert them. This 
+parameter parses NBT data as PREFIX:key:key:val where the keys are generally compound tags and values are 
+the value input getting checked against. For example, in the case of CustomName tag which has text and color 
+parameters, if you want to check if the color does not match `dark_aqua`, it would be formatted like 
+`EQUAL:INVERT:CustomName:color:dark_aqua`
+
+infernal: Requires Infernal Mobs to be installed. This is a list of all infernal qualities that are allowed
+to partially match the current qualities of the mob. Can include ALL to check for any infernal quality.
+
+infernal: Requires Champion to be installed. This is a list of all champion names that are allowed
+to partially match the current champion names of the mob. Can include ALL to check for any champion name.
+
+victory_id: [NYI] The numerical victory id corresponding to a registered victory trigger that will be 
+activatedwhen the mobs that allowed the current mob trigger to activate are killed.
+
+victory_timeout: [NYI] The number of ticks after the trigger is no longer active that the victory condition 
+will be checked for.
 ```
 
 
