@@ -484,7 +484,7 @@ check_above_level: See the height trigger.
 
 ## Simple Trigger List
 
-See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `loading`, `menu`, `generic`, `raining`, `storming`, `snowing`, `lowhp`, `dead`, `creative`, `spectator`, `pet`, `underwater`, `fishing`, `drowning`, `home`, `bloodmoon`, `bluemoon`, `harvestmoon`, `fallingstars`, `hurricane`, `sandstorm`, `acidrain`, `blizzard`, `cloudy`, and `lightrain`.
+See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `loading`, `menu`, `generic`, `raining`, `storming`, `snowing`, `lowhp`, `dead`, `creative`, `spectator`, `pet`, `underwater`, `elytra`, `fishing`, `drowning`, `home`, `bloodmoon`, `bluemoon`, `harvestmoon`, `fallingstars`, `hurricane`, `sandstorm`, `acidrain`, `blizzard`, `cloudy`, and `lightrain`.
 
 ### loading
 
@@ -581,6 +581,14 @@ Requires: NONE
 ### underwater
 
 Activates when the player is underwater.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### elytra
+
+Activates when the player is flying with an elytra
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
@@ -706,6 +714,10 @@ Activates during a cloudy
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+## Trigger Holder List
+
+See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `tornado`, `moon`, and `season`
 
 # Miscellaneous Features
 
