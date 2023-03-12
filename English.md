@@ -717,7 +717,7 @@ Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-w
 
 ## Trigger Holder List
 
-See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `tornado`, `moon`, and `season`
+See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `rainintensity`, `tornado`, `moon`, and `season`
 
 ### difficulty
 
@@ -998,6 +998,68 @@ resource_name: A list of advancement names that are allowed to partially match o
 the advancement gained by the player.
 ```
 
+### statistic
+
+[CURRENTLY BROKEN] Activates based on a stat value of the player
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`
+
+Requires: `identifier`, `resource_name`, `level`
+
+```
+resource_name: A list of stat names that are allowed to partially match at least 1 stat id.
+
+level: The numerical value of any matching stat must be greater than this
+```
+
+### command
+
+A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`
+
+Requires: `identifier`
+
+Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
+
+### raid
+
+Activates during a raid.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`
+
+Requires: (1.16.5+), `identifier`
+
+```
+level: The minimum wave number that the raid must reach before the trigger can activate.
+```
+
+### gamestage
+
+Activates based on whether the player has or does not certain gamestages.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `is_whitelist`
+
+Requires: [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `resource_name`
+
+```
+resource_name: A list of stage names that the player must contain at least one of.
+
+is_whitelist: If this is false, the player is not allowed to have any of the stage names
+listed in the resource_name parameter.
+```
+
+### rainintensity
+
+Activates based on the current rain strength.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `is_whitelist`
+
+Requires: [Dynamic Surroundings](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings) (1.12.2, 1.16.5), `identifier`, `level`
+
+```
+level: The current percentage strength of the rain must be greater than this value
+```
 
 
 # Miscellaneous Features
