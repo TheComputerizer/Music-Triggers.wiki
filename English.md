@@ -840,8 +840,20 @@ Requires: `identifier`, `resource_name` OR `biome_category` OR `rain_type` OR `b
 Note that despite the OR requirements, you can check as many of them as you want to, but you must have at least 1.
 
 ```
-resource_name: A list of dimension ids. If in 1.12.2, it is recommended to use numerical IDs to guard against
-mods that register null dimension names. The dimension id is allowed to partially match.
+resource_name: A list of biome ids where any are allowed to partially match the current biome.
+
+biome_category: A list of biome categories from which the biome must be from at least 1. These
+are also allowed to partially match.
+
+rain_type: The type of precipitation of the biome. Accepts "rain", "snow", "none" or "any" for any of them.
+
+biome_temperature: The temperature the biome must at or above.
+
+check_lower_temp: Reverses the temperature check so the biome has to be under or equal to it.
+
+biome_rainfall: The amount of precipitation the biome must receive.
+
+check_higher_rainfall: Reverses the rainfall check so it is the maximum rather than the minimum
 ```
 
 # Miscellaneous Features
