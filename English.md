@@ -899,14 +899,14 @@ horde_health_percentage: Sets a percentage in regards to the number of required 
 health parameter check.
 
 mob_nbt: Handles various aspects related to the NBT data of the mobs. If you are unfamiliar with how NBT 
-data works, I would avoid using this parameter entirely. With that in mind, there 6 different prefixes 
-to keep note of. These are KEY_PRESENT, VAL_PRESENT, GREATER, LESSER, EQUAL, and INVERT. KEY_PRESENT will 
-check if a tag with a specific key is present and it is a compound tag. VAL_PRESENT will check if a 
-value-based data parameter is present which is not a compound tag. GREATER will check if the referenced 
-numerical NBT value is greater than the given value. LESSER will check if the referenced numerical NBT 
-value is less than the given value. EQUAL is a catch-all parameter that can check if a numerical NBT value 
-is equal to a given one, if a boolean NBT value is equivalent to the given input, or if a string NBT value 
-matches the given input. It can also be used after a GREATER or LESSER check to allow the operation to 
+data works, I would recommend avoiding using this parameter entirely. With that in mind, there 6 different 
+prefixes to keep note of. These are KEY_PRESENT, VAL_PRESENT, GREATER, LESSER, EQUAL, and INVERT. 
+KEY_PRESENT will check if a tag with a specific key is present and it is a compound tag. VAL_PRESENT will 
+check if a value-based data parameter is present which is not a compound tag. GREATER will check if the 
+referenced numerical NBT value is greater than the given value. LESSER will check if the referenced numerical 
+NBT value is less than the given value. EQUAL is a catch-all parameter that can check if a numerical NBT 
+value is equal to a given one, if a boolean NBT value is equivalent to the given input, or if a string NBT 
+value matches the given input. It can also be used after a GREATER or LESSER check to allow the operation to 
 check for matching values as well. INVERT will check if a boolean NBT value is the opposite of the given 
 value. It can also be used after the KEY_PRESENT, VAL_PRESENT, or EQUAL checks to invert them. This 
 parameter parses NBT data as PREFIX:key:key:val where the keys are generally compound tags and values are 
@@ -926,6 +926,57 @@ activatedwhen the mobs that allowed the current mob trigger to activate are kill
 victory_timeout: [NYI] The number of ticks after the trigger is no longer active that the victory condition 
 will be checked for.
 ```
+
+### victory
+
+NYI
+
+### gui
+
+Activates based on the current GUI being displayed. Note that the implementation of this is currently kinda dumb, so other than the CREDITS case you might not want to use it.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of GUI class names that are allowed to partially match the class powering 
+the current GUI screen.
+```
+
+### effect
+
+Activates based on the potion effects currently applied to the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of effect names that are allowed to partially match one of the
+effects the player currently has applied
+```
+
+### zones
+
+Activates based on the coordinate position of the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`
+
+Requires: `identifier`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`
+
+```
+zone_min_x: The player's x coordinate must be greater than this value
+zone_max_x: The player's x coordinate must be less than this value
+zone_min_y: The player's y coordinate must be greater than this value
+zone_max_y: The player's y coordinate must be less than this value
+zone_min_z: The player's z coordinate must be greater than this value
+zone_max_z: The player's z coordinate must be less than this value
+```
+
+### pvp
+
+NYI
 
 
 # Miscellaneous Features
