@@ -169,6 +169,8 @@ server to function correctly. Here is the breakdown per version on which trigger
 - home
 - structure
 - mob
+- victory
+- pvp
 
 1.16.5+
 - home
@@ -177,6 +179,8 @@ server to function correctly. Here is the breakdown per version on which trigger
 - structure
 - mob
 - raid
+- victory
+- pvp
 ```
 
 ### Debug
