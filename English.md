@@ -1,4 +1,4 @@
-Latest Mod version: `6.3`
+Latest Mod version: `6.2`
 
 # Important Concepts
 
