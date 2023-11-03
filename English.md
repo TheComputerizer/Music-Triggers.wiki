@@ -2,6 +2,7 @@
 
 Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the process of being updated to 6.3)
 
+* [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 * [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
 	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
 		* [Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
@@ -11,7 +12,6 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 		* [Tables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#tables)
 		* [Variables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#variables)
 * [Getting Started](https://github.com/TheComputerizer/Music-Triggers/wiki/English#getting-started)
-	* [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 	* [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
 		* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
 		* [Channels](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channels)
@@ -65,6 +65,14 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 * [Miscellaneous Features](https://github.com/TheComputerizer/Music-Triggers/wiki/English#miscellaneous-features)
 	* [Music Discs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#music-discs)
 * [Issues & Support](https://github.com/TheComputerizer/Music-Triggers/wiki/English#issues--support)
+
+# In Game GUI
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+If you do not want to deal with any config files or having to learn the text structure of yet another complex mod, don't worry! This mod comes with a built-in gui to help you edit your song selection. By default you can open the GUI with `R`, but that can be changed via the keybind menu. The gui has descriptions for everything to help in building configurations. 
+
+I would still recommend reading the `Triggers` section under `Important Concepts` to get a grasp of how the basic logic behind the mod works even if you are only using the In Game GUI, however.
 
 # Important Concepts
 
@@ -175,12 +183,6 @@ Almost every number parameter in Music Triggers is able to be randomized. Instea
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 If you are a first time user of Music Triggers, this section will be very helpful to you.
-
-## In Game GUI
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-If you do not want to deal with any config files or having to learn the text structure of yet another complex mod, don't worry! This mod comes with a built-in gui to help you edit your song selection. By default you can open the GUI with `R`, but that can be changed via the keybind menu. The gui has descriptions for everything to help in building configurations
 
 ## File Structure
 
