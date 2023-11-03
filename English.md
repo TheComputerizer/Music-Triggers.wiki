@@ -11,12 +11,11 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 	* [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/English#toml-files)
 		* [Tables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#tables)
 		* [Variables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#variables)
-* [Getting Started](https://github.com/TheComputerizer/Music-Triggers/wiki/English#getting-started)
-	* [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
-		* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
-		* [Channels](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channels)
-		* [Registration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#registration)
-		* [Debug](https://github.com/TheComputerizer/Music-Triggers/wiki/English#debug)
+* [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
+	* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
+	* [Channels](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channels)
+	* [Registration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#registration)
+	* [Debug](https://github.com/TheComputerizer/Music-Triggers/wiki/English#debug)
 * [Channel Based Configuration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channel-based-configuration)
 	* [Main](https://github.com/TheComputerizer/Music-Triggers/wiki/English#main)
 		* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers-1)
@@ -177,16 +176,13 @@ Variables are what gets considered as a [parameter](https://github.com/TheComput
 
 Almost every number parameter in Music Triggers is able to be randomized. Instead of putting a number in, put a string in with the lower and upper bounds in like "lower:upper". For example if a `fade_in` parameter is set to `"100:200"` the actual fade_in value will be a number randomly selected between 100 and 200. Or if a `volume` is set to `"0.9:1.0"` for a song it will have a volume between 90%-100% when played
 
-
-# Getting Started
-
-## File Structure
+# File Structure
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 When you run the game for the first time with the mod installed, all the base files should be generated under a folder called `MusicTriggers` in the config folder. All files the mod uses will be in that  folder.
 
-### Songs
+## Songs
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
@@ -241,7 +237,7 @@ overrides_normal_music: Determines if the channel stops vanilla and blocked audi
 active trigger. The default value is true
 ```
 
-### Registration
+## Registration
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
@@ -275,7 +271,7 @@ server to function correctly. Here is the breakdown per version on which trigger
 - pvp
 ```
 
-### Debug
+## Debug
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
