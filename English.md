@@ -1,6 +1,6 @@
 # Index
 
-Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the process of being updated to 6.3)
+Latest Mod version: `6.3` (Wiki is a WIP updating from 6.2 info to 6.3 info)
 
 * [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 * [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
