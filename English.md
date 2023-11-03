@@ -1480,7 +1480,7 @@ the advancement gained by the player.
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-[CURRENTLY BROKEN] Activates based on a stat value of the player
+Activates based on a stat value of the player
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
@@ -1503,6 +1503,37 @@ Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song
 Requires: `identifier`
 
 Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
+
+### blockentity
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on tile entities that are around the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `resource_name`, `detection_range`, `detection_y_ratio`
+
+Requires: `identifier`, `resource_name`
+
+### inventory
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on certain items in certain slots of the player's inventory
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `items`, `slots`
+
+Requires: `identifier`, `items`
+
+```
+items: Determines the items that are allowed to match the specified slots. Accepts a list of [WIP]
+
+slots: Determines the inventory slots that will be checked for the matched items. Accepts a list
+of strings where each element correlates to a slot or group of slots to match. Valid elements include
+"MAINHAND", "OFFHAND", "HOTBAR", "ARMOR", "ANY", or a specific slot number. "MAINHAND" checks the
+item currently held in the main hand, "OFFHAND" checks the item currently held in the off hand,
+"HOTBAR" checks all 9 hotbar slots, "ARMOR" checks the 4 armor slots, and "ANY" is the default that
+checks all inventory slots.
+```
 
 ### raid
 
