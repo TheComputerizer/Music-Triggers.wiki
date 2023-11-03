@@ -1432,7 +1432,11 @@ zone_max_z: The player's z coordinate must be less than this value
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-WIP
+Activates when a player is damaged by another player
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `persistence`
 
 ### advancement
 
