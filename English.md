@@ -1282,7 +1282,7 @@ resource_name: A list of structure ids where any are allowed to partially match 
 
 Activates based on various conditions regarding living entities and bosses around the player.
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_percentage`
 
 Requires: `identifier`, `resource_name`, `level`
 
@@ -1319,10 +1319,10 @@ value is equal to a given one, if a boolean NBT value is equivalent to the given
 value matches the given input. It can also be used after a GREATER or LESSER check to allow the operation to 
 check for matching values as well. INVERT will check if a boolean NBT value is the opposite of the given 
 value. It can also be used after the KEY_PRESENT, VAL_PRESENT, or EQUAL checks to invert them. This 
-parameter parses NBT data as PREFIX:key:key:val where the keys are generally compound tags and values are 
+parameter parses NBT data as PREFIX;key;key;val where the keys are generally compound tags and values are 
 the value input getting checked against. For example, in the case of CustomName tag which has text and color 
 parameters, if you want to check if the color does not match `dark_aqua`, it would be formatted like 
-`EQUAL:INVERT:CustomName:color:dark_aqua`
+`EQUAL;INVERT;CustomName;color;dark_aqua`
 
 infernal: Requires Infernal Mobs to be installed. This is a list of all infernal qualities that are allowed
 to partially match the current qualities of the mob. Can include ALL to check for any infernal quality.
@@ -1330,18 +1330,27 @@ to partially match the current qualities of the mob. Can include ALL to check fo
 infernal: Requires Champion to be installed. This is a list of all champion names that are allowed
 to partially match the current champion names of the mob. Can include ALL to check for any champion name.
 
-victory_id: [NYI] The numerical victory id corresponding to a registered victory trigger that will be 
-activatedwhen the mobs that allowed the current mob trigger to activate are killed.
+victory_id: A string corresponding to the identifier of registered victory trigger that will be 
+activated when the mobs that allowed the current mob trigger to activate are killed.
 
-victory_timeout: [NYI] The number of ticks after the trigger is no longer active that the victory condition 
-will be checked for.
+victory_percentage: The percentage of entities able to activate the trigger in regards to the level
+parameter that need to be dead for the corresponding victory trigger to activate
 ```
 
 ### victory
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-WIP
+Activates based on entities from mob or pvp triggers that were killed.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `victory_timeout`
+
+Requires: `identifier`, `persistence`
+
+```
+victory_timeout: The number of ticks after the last known time an entity was able to activate its associated
+trigger that it is allowed to activate a victory trigger for
+```
 
 ### gui
 
