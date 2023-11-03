@@ -4,8 +4,8 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 
 * [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
 	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
-		* [Simple](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
-		* [Group](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders)
+		* [Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
+		* [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders)
 
 # Important Concepts
 
