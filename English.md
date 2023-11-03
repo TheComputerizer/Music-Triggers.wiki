@@ -1,3 +1,5 @@
+# Music Triggers
+
 Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the process of being updated to 6.3)
 
 # Index
