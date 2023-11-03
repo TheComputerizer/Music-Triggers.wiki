@@ -19,6 +19,7 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 * [Channel Based Configuration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channel-based-configuration)
 	* [Main](https://github.com/TheComputerizer/Music-Triggers/wiki/English#main)
 		* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers-1)
+			* [Music Linking](https://github.com/TheComputerizer/Music-Triggers/wiki/English#music-linking)
 		* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs-1)
 			* [Referencing Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#referencing-simple-triggers)
 			* [Referencing Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#referencing-trigger-holders)
@@ -363,7 +364,40 @@ If you want to use a [trigger holder](https://github.com/TheComputerizer/Music-T
           level = 1
 ```
 
-All of the different triggers and the parameters they accept are listed below.
+All of the different triggers and the parameters they accept are listed [below](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters-1).
+
+#### Music Linking
+
+Music Linking is a system where you can "link" triggers to each other, even across channels. This is useful if you want to have a song inherit the time where the song from previous trigger left off at, but it can also be used a crossfade helper between different channels or just to block music in another channel when a specific trigger is active. The accepted parameters are `channel`, `inherit_time`, `linked_triggers`, `required_triggers`, and `resume_after_link`. Here are what those do:
+
+```
+channel: The name of the channel that is being linked to. It is allowed to be the same as the parent channel of the trigger, but since each channel can only play 1 sound at a time it will not be able to crossfade.
+(Accepts any string)
+
+inherit_time: Determines if the song that starts playing after the linked trigger(s)
+become(s) active will be inherit the time from the last playing song of the trigger
+that was linked from.
+(Accepts true/false)
+
+linked_triggers: The list of triggers in the target channel that must be active for
+the link to occur.
+(Accepts a list of strings)
+
+required_triggers: The list of triggers in addition to the parent trigger of this
+link that must be active in the channel of the parent trigger for the link to occur.
+If this parameter is empty or not included, it means that only the parent trigger is
+allowed to be active, but if the only element is the parent trigger that means that
+the parent trigger is allowed to be active with any combination of other triggers.
+Any other combination of triggers listed here means only that combination of triggers 
+is allowed to be active.
+(Accepts a list of strings)
+
+resume_after_link: Determines whether the song playing before the link occurred should
+resume where it left off when the link is finished. If inherit_time is false, this
+means the song plays where it left off, but if inherit_time is true, it will play the
+song from where the linked song left off.
+(Accepts true/false)
+```
 
 ### Songs
 
