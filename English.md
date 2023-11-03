@@ -36,6 +36,8 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 		* [From](https://github.com/TheComputerizer/Music-Triggers/wiki/English#from)
 	* [Redirect](https://github.com/TheComputerizer/Music-Triggers/wiki/English#redirect)
 	* [Jukebox](https://github.com/TheComputerizer/Music-Triggers/wiki/English#jukebox)
+		* [Custom Display Names](https://github.com/TheComputerizer/Music-Triggers/wiki/English#custom-display-names)
+		* [Custom Disc Textures](https://github.com/TheComputerizer/Music-Triggers/wiki/English#custom-disc-textures)
 * [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
 	* [Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters-1)
 	* [Simple Trigger List](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-trigger-list)
