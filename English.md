@@ -798,8 +798,8 @@ start_toggled: Sets whether the trigger will start toggled on or off. See the To
 
 not: Inverts the parameters so that the trigger is only active when they are not all met.
 
-passive_persistence: Determines whether triggers that are playable but not active will have their persistence timers
-get reset.
+passive_persistence: Determines whether triggers that are playable but not active will have their persistence
+timers get reset.
 
 toggle_inactive_playable: Determines if triggers that are playable but not active get toggled off
 
