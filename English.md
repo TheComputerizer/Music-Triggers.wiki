@@ -794,7 +794,8 @@ zone_max_z: See the zones trigger.
 resource_name: A list of strings used for anything that needs to access a registry. It will be explained more in 
 depth for the triggers that use it.
 
-start_toggled: Sets whether the trigger will start toggled on or off. See the Toggles section for more information.
+start_toggled: Sets whether the trigger will start toggled on or off. See the Toggles section for more
+information.
 
 not: Inverts the parameters so that the trigger is only active when they are not all met.
 
@@ -803,8 +804,8 @@ timers get reset.
 
 toggle_inactive_playable: Determines if triggers that are playable but not active get toggled off
 
-detection_range: The range in blocks a triggers that uses it will check. It will be explained more in depth for the 
-triggers that use it.
+detection_range: The range in blocks a triggers that uses it will check. It will be explained more in depth for
+the triggers that use it.
 
 mob_targeting: See the mob trigger.
 
