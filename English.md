@@ -180,10 +180,6 @@ Almost every number parameter in Music Triggers is able to be randomized. Instea
 
 # Getting Started
 
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-If you are a first time user of Music Triggers, this section will be very helpful to you.
-
 ## File Structure
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
