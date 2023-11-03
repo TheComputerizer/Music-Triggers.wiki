@@ -1,30 +1,51 @@
-Latest Mod version: `6.2`
+Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the process of being updated to 6.3)
+
+# Index
+
+* [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
+	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
+		* [Simple](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
+		* [Group](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders)
 
 # Important Concepts
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Before getting into the specifics of how things work, there are some things that will be referenced throughout the entire page that are important to know.
 
 ## Triggers
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 A trigger is basically an in-game event that you can attach to a song to control when that song is able to play. There are many different triggers that are able to be accessed, but the most important thing to note is that there are 2 different types
 
 ### Simple Triggers
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 A simple trigger is a trigger that can only accept a few different parameters and may not require any to be present at all in some cases. These are the easiest to use "as is" and do not require much configuration
 
 ### Trigger Holders
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 A trigger holder is a type of trigger that can have sub-triggers. These sub-triggers are denoted by the use of the `identifier` parameter. When defining an instance of a trigger holder it _must_ have an identifier present, or that trigger will fail to load in. Identifiers are completely arbitrary, meaning it does not matter what your identifier is as long as it is some kind of string value. It might be a good idea for it to be associated with what the trigger is trying to accomplish though. Identifiers are also unique to that specific trigger, which means using an identifier that has already been defined by another trigger makes no difference.
 
 ## Parameters
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 A parameter is simple a variable type that can be defined for a specific object. For example, volume for songs, fade values for triggers, and triggers for songs are all different parameters. These can be string, numbers, boolean values, or lists. Note that Music Triggers will assume lists are composed of string values. Anything that is a string should be in quotes, but otherwise they are unnecessary.
 
 ## TOML Files
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Most of the config files are TOML files, so it may be helpful to familiarize yourself with the format works before getting into specific configurations of the mod. You can read a full description about the TOML format [here](https://toml.io/en/v1.0.0), but there are a few niche things about how Music Triggers parses TOML files which are a bit pickier than that page might say.
 
 ### Tables
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 A table in a TOML file is essentially a string header that will point to variables (parameters) and other nested tables. Each table will consider all lines that come after it which have an extra tab (or 4 spaces) as being under the table until a line that it not blank and not a comment is reached which does not meet the spacing requirements. Defining a child table under one of a higher level should be done like:
 
@@ -73,6 +94,8 @@ In the case of Music Triggers, this is most prevalent to when complex triggers a
 
 ### Variables
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Variables are what gets considered as a [parameter](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters). In the context the TOML format, it is the name of parameter and then `=` and then the variable. As dates are not used in the context of Music Triggers, the parameter types you should be familiar with are integers, decimal numbers, boolean values (true/false), string values, and lists. Numbers and boolean values can be input as is, but strings need to be surrounded by quotation marks (`"`). List values are surrounded by brackets and are not allowed to span across multiple lines. Since Music Triggers does not utilize lists much it assumes all list values are strings and should therefore be in quotes. Below is an example of all the different accepted variable types:
 
 ```
@@ -90,17 +113,25 @@ Almost every number parameter in Music Triggers is able to be randomized. Instea
 
 # Getting Started
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 If you are a first time user of Music Triggers, this section will be very helpful to you.
 
 ## In Game GUI
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 If you do not want to deal with any config files or having to learn the text structure of yet another complex mod, don't worry! This mod comes with a built-in gui to help you edit your song selection. By default you can open the GUI with `R`, but that can be changed via the keybind menu. The gui has descriptions for everything to help in building configurations
 
 ## File Structure
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 When you run the game for the first time with the mod installed, all the base files should be generated under a folder called `MusicTriggers` in the config folder. All files the mod uses will be in that  folder.
 
 ### Songs
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 If you choose to use local audio files, you should drop them in a folder called `songs` under `config/MusicTriggers`. For more advanced use cases, you can set custom directories per channel, and those channels will check in the set directory for audio files instead of the default ones. A single channel is not allowed to check 2 separate folder, but you are allowed to have multiple channels checking the same folder. The sound files themselves can be any of the following formats
 
@@ -116,6 +147,8 @@ If you choose to use local audio files, you should drop them in a folder called 
 ```
 
 ### Channels
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 There is a file automatically generated called `channels.toml`. This file is where you will go to define your channels and the config files that come with them. As this is a preset config, you cannot override it with config files from within a specific channel. The name of a channel can be virtually anything you want it to be, with the exception of "jukebox", "preview", or the same name as a previously registered channel. To set the name, of a channel, just use it as the name of the table for that channel like `[channelName]`. Remember that table names cannot have spaces. As with all config files read in by Music Triggers, `channels.toml` is read from top to bottom, meaning that channels higher in the files will be registered first. Each registered channel can accept the parameters `main`, `transitions`, `commands`, `toggles`, `redirect`, `jukebox`, `songs_folder`, `sound_category`, `paused_by_jukebox`, and `overrides_normal_music`. Here are what those do:
 
@@ -153,6 +186,8 @@ active trigger. The default value is true
 
 ### Registration
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 There is another file automatically generated called `registration.toml`. As this is a preset config, you cannot 
 override it with config files from channels.  Within this file you will find 2 options regarding registration. 
 Those are `REGISTER_DISCS` and `CLIENT_SIDE_ONLY` Here are what those options do:
@@ -184,6 +219,8 @@ server to function correctly. Here is the breakdown per version on which trigger
 ```
 
 ### Debug
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 The 3rd file automatically generated called `debug.toml`. As this is a preset config, you cannot override it with 
 config files from channels. Within this file you will find 8 different config options. Those are `SHOW_DEBUG`, 
@@ -219,13 +256,19 @@ by default
 
 # Channel Based Configuration
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 There are 6 different file types that will generate for each registered channel. The these types are `main`, `transitions`, `commands`, `toggles`, `redirect`, and `jukebox`. All channel based config files are TOML files with the exception of `redirect` and `jukebox` which are simple txt files.
 
 ## Main
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 The main config files is where your trigger and song configurations go. This is the file you will be mainly using when configuring the mod
 
 ### Triggers
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 All triggers go under a `triggers` table and each trigger is defined by a table with the name of that trigger under that. For example, when you want to define the menu trigger - one of the simplest and most straightforward triggers the mod offers - it would look something like this:
 
@@ -262,6 +305,8 @@ If you want to use a [trigger holder](https://github.com/TheComputerizer/Music-T
 All of the different triggers and the parameters they accept are listed below.
 
 ### Songs
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 All songs go under a `[songs]` table and each song is defined by a table with the name of that song under that. For example, when you add a menu trigger to a song called `songOne`, it would look like:
 
@@ -331,6 +376,8 @@ num_loops: The number of times the loop will run before allowing the song to con
 
 ### Universal Parameters
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Both triggers and songs are able to have "universal parameters" which are fallback parameters that are drawn from when the respective parameters are not set. Each set will go under a `[universal]` table under either the `[triggers]` table or the `[songs]` table. Yes, this does mean you cannot have a song titled "universal" as the name would conflict.
 
 The accepted universal trigger parameters are `fade_in`, `fade_out`, `start_delay`, `trigger_delay`, `song_delay`, and `persistence`.
@@ -339,9 +386,13 @@ The accepted universal song parameters are `volume`, `pitch`, `play_once`, and `
 
 ## Transitions
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 The transitions file allows you to attach title cards and image cards to certain trigger configurations so that when the required triggers are all active, some text or an image is rendered to the screen.
 
 ### Title Cards
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 All title cards go under a `[title]` table. The accepted title card parameters are `triggers`, `titles`, `subtitles`, `title_color`, `subtitle_color`, `play_once`, `vague`, `centered`, `horizontal_alignment`, `vertical_alignment`, `x`, `y`, `scale_x`, `scale_y`, and `subtitle_scale`. Here are what those do:
 
@@ -386,6 +437,8 @@ subtitle_scale: The scale of the subtitle in reference to the title, where the d
 
 ### Image Cards
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 All image cards go under an `[image]` table. The accepted image card parameters are `triggers`, `name`, `time`, `fade_in`, `fade_out`, `opacity`, `scale_x`, `scale_y`, `horizontal_alignment`, `vertical_alignment`, `x`, `y`, `play_once`, and `vague`. Here are what those do:
 
 ```
@@ -425,6 +478,8 @@ vague: If this is true, the set triggers need to be playable, but not necessaril
 
 ## Commands
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 As the name implies, the commands file allow commands to be attached to trigger configurations so that when the required triggers are all active, the command will be sent to the server to be run.
 
 Each command will go under a `[command]` table. There are 2 parameters commands can accept, being `literal` and `triggers`
@@ -438,9 +493,13 @@ they are seen in the debug info for this to work correctly
 
 ## Toggles
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 The toggles file allows you to dynamically activate and deactivate triggers based on other triggers playing. Each toggle will go under a `[toggle]` table, in which each toggle table can have up to 3 `[to]` and 3 `[from]` child tables.
 
 ### To
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Each `[to]` child table must contain both a `condition` and a `triggers` parameter.
 
@@ -453,6 +512,8 @@ the triggers as how they are seen in the debug info for this to work correctly
 ```
 
 ### From
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Each `[from]` child table must contain both a `condition` and a `triggers` parameter and may contain a `play_once` parameter.
 
@@ -469,6 +530,8 @@ play_once: Determines whether the toggle will run once or if it is allowed to ru
 ```
 
 ## Redirect
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 The redirect file is a special config file that allows you to assign song names to sounds registered to the vanilla sound engine and external URLs for streaming audio.
 
@@ -487,13 +550,19 @@ The redirect file comes with some instructions when it gets generated, but the b
 
 ## Jukebox
 
-NYI
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+WIP
 
 # Triggers
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 There are **49** different triggers that can be set and **46** different parameters that can be attached to the various triggers. Different triggers accept and require different parameters. 
 
 ## Parameters
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, and `check_above_level`. Here are what those do:
 
@@ -599,9 +668,13 @@ check_above_level: See the height trigger.
 
 ## Simple Trigger List
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `loading`, `menu`, `generic`, `raining`, `storming`, `snowing`, `lowhp`, `dead`, `creative`, `spectator`, `pet`, `underwater`, `elytra`, `fishing`, `drowning`, `home`, `bloodmoon`, `bluemoon`, `harvestmoon`, `fallingstars`, `hurricane`, `sandstorm`, `acidrain`, `blizzard`, `cloudy`, and `lightrain`.
 
 ### loading
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates while the game is loading before the title screen is shown.
 
@@ -611,6 +684,8 @@ Requires: NONE
 
 ### menu
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates on the title screen before a world is joined.
 
 Accepts no parameters on its own, but is still affected by the [universal trigger parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
@@ -618,6 +693,8 @@ Accepts no parameters on its own, but is still affected by the [universal trigge
 Requires: NONE
 
 ### generic
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates only when there are no other triggers active.
 
@@ -627,6 +704,8 @@ Requires: NONE
 
 ### raining
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when it is raining.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -634,6 +713,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### storming
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when it is thundering
 
@@ -643,6 +724,8 @@ Requires: NONE
 
 ### snowing
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when it is snowing
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -650,6 +733,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### lowhp
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the player is at or below the health threshold.
 
@@ -663,6 +748,8 @@ level: The current percentage of max health for the player
 
 ### dead
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when the player is dead.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -670,6 +757,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### creative
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the player is in creative mode.
 
@@ -679,6 +768,8 @@ Requires: NONE
 
 ### spectator
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when the player is in spectator mode.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -686,6 +777,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### pet
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when there a pet owned by the player within 16 blocks of the player's position.
 
@@ -695,6 +788,8 @@ Requires: NONE
 
 ### underwater
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when the player is underwater.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -702,6 +797,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### elytra
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the player is flying with an elytra
 
@@ -711,6 +808,8 @@ Requires: NONE
 
 ### fishing
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when the player is fishing in water.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -718,6 +817,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: NONE
 
 ### drowning
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the player's air level is below the set level.
 
@@ -730,6 +831,8 @@ level: The air level the player must be at for the trigger to activate. Maximum 
 ```
 
 ### home
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the player is close to their respawn position
 
@@ -744,6 +847,8 @@ The default value is 16 blocks
 
 ### bloodmoon
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when a bloodmoon is active
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -751,6 +856,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon) (1.12.2), [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2), or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
 
 ### bluemoon
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when a bluemoon is active
 
@@ -760,6 +867,8 @@ Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enh
 
 ### harvestmoon
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when a harvestmoon is active
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -768,6 +877,8 @@ Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2) or [E
 
 ### fallingstars
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when stars are falling
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -775,6 +886,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2)
 
 ### hurricane
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates during a hurricane
 
@@ -788,6 +901,8 @@ detection_range: The range that will be checked for a hurricane. The default val
 
 ### sandstorm
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates during a sandstorm
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
@@ -800,6 +915,8 @@ detection_range: The range that will be checked for a sandstorm. The default val
 
 ### acidrain
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when it is acid raining
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -807,6 +924,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
 
 ### blizzard
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates during a blizzard
 
@@ -816,6 +935,8 @@ Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-w
 
 ### lightrain
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when it is lightly raining
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -823,6 +944,8 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
 
 ### cloudy
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates during a cloudy weather event
 
@@ -832,9 +955,13 @@ Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-w
 
 ## Trigger Holder List
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `rainintensity`, `tornado`, `moon`, and `season`
 
 ### difficulty
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when the difficulty of the world matches the set level.
 
@@ -852,6 +979,8 @@ level: The required difficulty level of the current world.
 ```
 
 ### time
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates under specific time, day, and moon conditions.
 
@@ -887,6 +1016,8 @@ highest_day_number: The maximum day number of the world.
 
 ### light
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates under certain light conditions
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `light_type`
@@ -900,6 +1031,8 @@ light_type: The type of light that gets checked for. Accepts "block", "sky", or 
 ```
 
 ### height
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates under certain height conditions based on the y level of the player,
 
@@ -919,6 +1052,8 @@ If this is true, check_for_sky will be ignored.
 
 ### riding
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates when the player is riding something
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -933,6 +1068,8 @@ name must match exactly, but if the id is used, it is allowed to partially match
 
 ### dimension
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates based on the dimension the player is in
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -945,6 +1082,8 @@ mods that register null dimension names. The dimension id is allowed to partiall
 ```
 
 ### biome
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates based on the biome the player is in
 
@@ -973,6 +1112,8 @@ check_higher_rainfall: Reverses the rainfall check so it is the maximum rather t
 
 ### structure
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates based on the structure the player is in
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -984,6 +1125,8 @@ resource_name: A list of structure ids where any are allowed to partially match 
 ```
 
 ### mob
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates based on various conditions regarding living entities and bosses around the player.
 
@@ -1044,9 +1187,13 @@ will be checked for.
 
 ### victory
 
-NYI
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+WIP
 
 ### gui
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates based on the current GUI being displayed. Note that the implementation of this is currently kinda dumb, so other than the CREDITS case you might not want to use it.
 
@@ -1061,6 +1208,8 @@ the current GUI screen.
 
 ### effect
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates based on the potion effects currently applied to the player.
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -1073,6 +1222,8 @@ effects the player currently has applied
 ```
 
 ### zones
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates based on the coordinate position of the player.
 
@@ -1096,9 +1247,13 @@ zone_max_z: The player's z coordinate must be less than this value
 
 ### pvp
 
-NYI
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+WIP
 
 ### advancement
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates when a player gains an advancement
 
@@ -1115,6 +1270,8 @@ the advancement gained by the player.
 
 ### statistic
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 [CURRENTLY BROKEN] Activates based on a stat value of the player
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -1129,6 +1286,8 @@ level: The numerical value of any matching stat must be greater than this
 
 ### command
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -1138,6 +1297,8 @@ Requires: `identifier`
 Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
 
 ### raid
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates during a raid.
 
@@ -1150,6 +1311,8 @@ level: The minimum wave number that the raid must reach before the trigger can a
 ```
 
 ### gamestage
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates based on whether the player has or does not certain gamestages.
 
@@ -1166,6 +1329,8 @@ listed in the resource_name parameter.
 
 ### rainintensity
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates based on the current rain strength.
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -1177,6 +1342,8 @@ level: The current percentage strength of the rain must be greater than this val
 ```
 
 ### tornado
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates if there is a tornado at or above the correct level nearby
 
@@ -1193,6 +1360,8 @@ detection_range: The range that will be checked for a tornado. The default value
 
 ### moon
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 Activates during a custom moon event.
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
@@ -1204,6 +1373,8 @@ resource_name: A list of moon names that the current moon event is allowed to pa
 ```
 
 ### season
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 Activates during a season
 
@@ -1222,14 +1393,20 @@ level: The current season must be this.
 
 # Miscellaneous Features
 
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
 There are a few other features of Music Triggers that don't really fit into any of the other categories, so they will be mentioned here instead
 
 ## Music Discs
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 If `REGISTER_DISCS` is enabled in the registration config, you can use a music recorder to "record" the currently playing audio onto a blank music disc. Simply right click a blank music disc into a music recorder while a song is playing and after a maximum time of 30 seconds, an enhanced music disc will pop out with the correct song attached to it. Enhanced music discs will have a different texture based on the highest priority trigger that was active when it was recorded. In the case of multiple channels playing audio at the same time, a random channel will be chosen to be recorded from.
 
 Since you cannot use a music recorder on the title screen, the menu trigger has a special method of recording. Simply put an enhanced music disc that has already been recorded back into the music recorder and it will be colored differently, indicating it is looking for menu songs. If multiple menu songs are present, a random one will be chosen. If no menu songs are present, the recording will fail and the original disc will be returned.
 
 # Issues & Support
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 If you have an issue or are confused about something, don't hesitate to let me know! You can do so by [submitting an issue](https://github.com/TheComputerizer/Music-Triggers/issues) if you notice something not working correctly, or joining the [Discord server](https://discord.gg/FZHXFYp8fc) as I am very active there. Even if I am not online, there will almost certainly be someone willing to help you out in setting things up
