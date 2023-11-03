@@ -6,6 +6,17 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
 		* [Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
 		* [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders)
+	* [Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters)
+	* [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/English#toml-files)
+		* [Tables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#tables)
+		* [Variables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#variables)
+* [Getting Started](https://github.com/TheComputerizer/Music-Triggers/wiki/English#getting-started)
+	* [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
+	* [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
+		* [Songs](hhttps://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
+		* [Channels](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channels)
+		* [Registration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#registration)
+		* [Debug](https://github.com/TheComputerizer/Music-Triggers/wiki/English#debug)
 
 # Important Concepts
 
