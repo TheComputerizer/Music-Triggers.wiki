@@ -13,7 +13,7 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 * [Getting Started](https://github.com/TheComputerizer/Music-Triggers/wiki/English#getting-started)
 	* [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 	* [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
-		* [Songs](hhttps://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
+		* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs)
 		* [Channels](https://github.com/TheComputerizer/Music-Triggers/wiki/English#channels)
 		* [Registration](https://github.com/TheComputerizer/Music-Triggers/wiki/English#registration)
 		* [Debug](https://github.com/TheComputerizer/Music-Triggers/wiki/English#debug)
