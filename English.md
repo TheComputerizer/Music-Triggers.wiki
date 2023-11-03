@@ -858,7 +858,7 @@ when the parameters to activate the trigger are no longer met.
 
 detection_y_ratio: Determines the vertical ratio of the detection_range parameter.
 
-toggle_save_status: Determines how toggles status for the trigger is saved/set.
+toggle_save_status: Determines how the toggle status for the trigger is saved/set.
 1 = Toggle status is reset upon logging out of a world
 2 = Toggle status is saved upon logging out of a world and read upon logging into a world
 ```
