@@ -457,32 +457,39 @@ In order to reference an instance of a [trigger holder](https://github.com/TheCo
 
 #### Song Parameters
 
-In addition to the `triggers` parameter, there are 5 other parameters that can be defined for audio. Those are `volume`, `pitch`, `chance`, `play_once`, and `must_finish`. Here are what each of them do:
+In addition to the `triggers` parameter, there are 5 other parameters that can be defined for audio. Those are `chance`, `must_finish`, `pitch`, `play_once`, `play_x`, `resume_on_play`, and `volume`. Here are what each of them do:
 
 ```
-volume: The value here represents the volume percentage of the song after the category is taken into account, where 
-1 is 100%. Note that up to 10x the normal maximum volume is supported but that does not mean it is a good idea to 
-set it to that
-(Accepts any decimal value between 0 and 10)
-
-pitch: Can be used to change the pitch of the song
-(Accepts any decimal value between 0.5 and 1.5)
-
 chance: A weighted chance value for the song to play within the song pool for a trigger. Default: 100
 Note that even if you change the chance for a song to play, the mod will still never play the same song twice in a 
 row for the same trigger
 (Accepts any positive integer value)
+
+must_finish: The song must finish playing before the trigger is able to change
+(Accepts true/false)
+
+pitch: NYI
 
 play_once: Allows for specifying various different levels of having the song only play once
 1 = The song can only play once within a trigger until the trigger gets changed, but resets when there are no more 
 songs to play
 2 = The song can only play once within a trigger until the trigger gets changed. Does not get reset if there are no 
 more songs to play
-3 = A song can only play once before it gets erased from the trigger mapping. Does not erase the song from the 
-config file or GUI
+3 = The song can only play once for every time you are logged into a world
+4 = The song can only play once per world
+5 = The song can only play once per game session
 
-must_finish: The song must finish playing before the trigger is able to change
+play_x: Determines the number of time the song has to be played before play_once can take effect
+(Accepts any positive integer)
+
+resume_on_play: Determines if the song will resume playing from the last known time when it is played more than
+once per session
 (Accepts true/false)
+
+volume: The value here represents the volume percentage of the song after the category is taken into account, where 
+1 is 100%. Note that up to 10x the normal maximum volume is supported but that does not mean it is a good idea to 
+set it to that
+(Accepts any decimal value between 0 and 10)
 ```
 
 #### Loop Points
@@ -738,7 +745,7 @@ There are **49** different triggers that can be set and **46** different paramet
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, and `check_above_level`. Here are what those do:
+Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, `check_above_level`, `slots`, `items`, `max_tracks`, `detection_y_ratio`, and `toggle_save_status`. Here are what those do:
 
 ```
 priority: The numerical priority of a trigger. In the case of multiple triggers being able to play at once, the 
@@ -838,6 +845,19 @@ check_higher_rainfall: See the biome trigger.
 check_for_sky: See the height trigger.
 
 check_above_level: See the height trigger.
+
+slots: See the inventory trigger.
+
+items: See the inventory trigger.
+
+max_tracks: Determines the number of songs the trigger is able to play before it is no longer active. Resets
+when the parameters to activate the trigger are no longer met.
+
+detection_y_ratio: Determines the vertical ratio of the detection_range parameter.
+
+toggle_save_status: Determines how toggles status for the trigger is saved/set.
+1 = Toggle status is reset upon logging out of a world
+2 = Toggle status is saved upon logging out of a world and read upon logging into a world
 ```
 
 ## Simple Trigger List
