@@ -445,7 +445,7 @@ num_loops: The number of times the loop will run before allowing the song to con
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Both triggers and songs are able to have "_universal parameters_" which are fallback parameters that are drawn from when the respective parameters are not set. Universal parameters can be overwritten for specific triggers and songs by defining a non default value for the associated parameter for that trigger or song. Each universal parameter set will go under a `[universal]` table under either the `[triggers]` table or the `[songs]` table. 
+Both triggers and songs are able to have _universal parameters_ which are fallback parameters that are drawn from when the respective parameters are not set. Universal parameters can be overwritten for specific triggers and songs by defining a non default value for the associated parameter for that trigger or song. Each universal parameter set will go under a `[universal]` table under either the `[triggers]` table or the `[songs]` table. 
 
 #### Universal Trigger Parameters
 
@@ -642,7 +642,31 @@ The redirect file comes with some instructions when it gets generated, but the b
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-WIP
+The jukebox file is a special config file that allows you to assign songs to a _Custom Music Disc_ without having to assign them to a trigger first.
+
+Similar to the redirect config, you can define a song by doing `name = songName`, where `name` is the name you want to assign to the song, and `songName` is the actual file name in the case of local songs, or the `name` from the redirect config in the case of redirected songs. Whatever you set the `name` to here is how you will reference the sound in other places.
+
+Songs defined by the jukebox config also have built in support for custom display names and music disc texture, though both can only be added via a resource pack. 
+
+### Custom Display Names
+
+For display names, you can add a language file in your resource pack under `assets/musictriggers/lang` and name it `en_us.lang` if you are on 1.12.2 or `en_us.json` if you are on a modern version of the game. Alternatively for other languages, you can see the valid language codes [here](https://minecraft.wiki/w/Language).
+
+In the language file, you can set your display name like this if you are on 1.12.2
+```
+musictriggers.record.name=Custom Display Name
+```
+or like this if you are on a modern version
+```
+{
+    "musictriggers.record.name": "Custom Display Name"
+}
+```
+where `name` refers to the name you set in your config file.
+
+### Custom Disc Textures
+
+Custom disc textures are a bit more involved, but **[WIP SECTION]**
 
 # Triggers
 
