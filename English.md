@@ -20,7 +20,13 @@ Latest Mod version: `6.3` (Most of the wiki still pertains to 6.2 and is in the 
 	* [Main](https://github.com/TheComputerizer/Music-Triggers/wiki/English#main)
 		* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers-1)
 		* [Songs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#songs-1)
+			* [Referencing Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#referencing-simple-triggers)
+			* [Referencing Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#referencing-trigger-holders)
+			* [Song Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#song-parameters)
+			* [Loop Points](https://github.com/TheComputerizer/Music-Triggers/wiki/English#loop-points)
 		* [Universal Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
+			* [Universal Trigger Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-trigger-parameters)
+			* [Universal Song Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-song-parameters)
 	* [Transitions](https://github.com/TheComputerizer/Music-Triggers/wiki/English#main)
 		* [Title Cards](https://github.com/TheComputerizer/Music-Triggers/wiki/English#title-cards)
 		* [Image Cards](https://github.com/TheComputerizer/Music-Triggers/wiki/English#image-cards)
@@ -361,7 +367,7 @@ All of the different triggers and the parameters they accept are listed below.
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-#### H4 Test
+#### Referencing Simple Triggers
 
 All songs go under a `[songs]` table and each song is defined by a table with the name of that song under that. For example, when you add a menu trigger to a song called `songOne`, it would look like:
 
@@ -379,6 +385,8 @@ Or if you one a song called `other3` to be able to play only when multiple trigg
         triggers = [ "raining" "pet" ]
 ```
 
+#### Referencing Trigger Holders
+
 In order to reference an instance of a [trigger holder](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) you need both the name of the trigger and its identifier parameter in the format of `name-identifier`. For instance, if you were to define a `time` trigger with an identifier of `night` that only plays during the nighttime, and a `dimension` with an identifier of `overworld` that only plays in the overworld and you have a song called `nighttime1` which should only play when both of those are active, it would look like this:
 
 ```
@@ -386,6 +394,8 @@ In order to reference an instance of a [trigger holder](https://github.com/TheCo
     [songs.nighttime1]
         triggers = [ "time-night" "dimension-overworld" ]
 ```
+
+#### Song Parameters
 
 In addition to the `triggers` parameter, there are 5 other parameters that can be defined for audio. Those are `volume`, `pitch`, `chance`, `play_once`, and `must_finish`. Here are what each of them do:
 
@@ -415,6 +425,8 @@ must_finish: The song must finish playing before the trigger is able to change
 (Accepts true/false)
 ```
 
+#### Loop Points
+
 Songs can also have _loop points_ defined for them in addition to the rest of the parameters. For each loop, you need a `[loop]` table under the song. While they are called "loops" they can be used for more than just going back to a certain point in the song. The accepted loop parameters are `from`, `to`, and `num_loops`:
 
 ```
@@ -433,11 +445,34 @@ num_loops: The number of times the loop will run before allowing the song to con
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Both triggers and songs are able to have "universal parameters" which are fallback parameters that are drawn from when the respective parameters are not set. Each set will go under a `[universal]` table under either the `[triggers]` table or the `[songs]` table. Yes, this does mean you cannot have a song titled "universal" as the name would conflict.
+Both triggers and songs are able to have "_universal parameters_" which are fallback parameters that are drawn from when the respective parameters are not set. Universal parameters can be overwritten for specific triggers and songs by defining a non default value for the associated parameter for that trigger or song. Each universal parameter set will go under a `[universal]` table under either the `[triggers]` table or the `[songs]` table. 
 
-The accepted universal trigger parameters are `fade_in`, `fade_out`, `start_delay`, `trigger_delay`, `song_delay`, and `persistence`.
+#### Universal Trigger Parameters
+
+The accepted universal trigger parameters are `fade_in`, `fade_out`, `persistence`, `song_delay`, `start_delay`, `stop_delay`, and `trigger_delay`.
+
+**Universal Triggers Example**
+```
+[triggers]
+    [triggers.universal]
+        fade_in = 50
+        fade_out = 50
+        persistence = 100
+```
+
+#### Universal Song Parameters
 
 The accepted universal song parameters are `volume`, `pitch`, `play_once`, and `must_finish`.
+
+Note that you cannot have a song titled `universal`, since that would conflict with the universal parameters.
+
+**Universal Songs Example**
+```
+[songs]
+    [songs.universal]
+        volume = 0.75
+        play_once = 1
+```
 
 ## Transitions
 
