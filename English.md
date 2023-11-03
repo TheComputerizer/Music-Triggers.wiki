@@ -371,7 +371,9 @@ All of the different triggers and the parameters they accept are listed [below](
 Music Linking is a system where you can "link" triggers to each other, even across channels. This is useful if you want to have a song inherit the time where the song from previous trigger left off at, but it can also be used a crossfade helper between different channels or just to block music in another channel when a specific trigger is active. The accepted parameters are `channel`, `inherit_time`, `linked_triggers`, `required_triggers`, and `resume_after_link`. Here are what those do:
 
 ```
-channel: The name of the channel that is being linked to. It is allowed to be the same as the parent channel of the trigger, but since each channel can only play 1 sound at a time it will not be able to crossfade.
+channel: The name of the channel that is being linked to. It is allowed to be the
+same as the parent channel of the trigger, but since each channel can only play 1
+sound at a time it will not be able to crossfade.
 (Accepts any string)
 
 inherit_time: Determines if the song that starts playing after the linked trigger(s)
