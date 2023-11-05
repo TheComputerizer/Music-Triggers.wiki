@@ -747,7 +747,7 @@ There are **49** different triggers that can be set and **46** different paramet
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, `check_above_level`, `slots`, `items`, `max_tracks`, `detection_y_ratio`, and `toggle_save_status`. Here are what those do:
+Some parameters have different functions in different triggers, but below is a general rundown for all of them. If a parameter acts different for a specific trigger, it will be outlined under that trigger. Note that in the case of trigger combinations, parameters are generally taken from the highest priority trigger in the combination. The accepted parameters are `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `persistence`, `start_delay`, `time_bundle`, `start_hour`, `end_hour`, `lowest_day_number`, `highest_day_number`, `zone_min_x`, `zone_max_x`, `zone_min_y`, `zone_max_y`, `zone_min_z`, `zone_max_z`, `resource_name`, `start_toggled`, `not`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`, `mob_targeting`, `health`, `horde_targeting_percentage`, `horde_health_percentage`, `mob_nbt`, `infernal`, `champion`, `victory_id`, `victory_timeout`, `moon_phase`, `light_type`, `is_whitelist`, `biome_category`, `rain_type`, `biome_temperature`, `check_lower_temp`, `biome_rainfall`, `check_higher_rainfall`, `check_for_sky`, `check_above_level`, `slots`, `items`, `max_tracks`, `detection_y_ratio`, `toggle_save_status`, and `stop_delay`. Here are what those do:
 
 ```
 priority: The numerical priority of a trigger. In the case of multiple triggers being able to play at once, the 
@@ -861,6 +861,9 @@ detection_y_ratio: Determines the vertical ratio of the detection_range paramete
 toggle_save_status: Determines how the toggle status for the trigger is saved/set.
 1 = Toggle status is reset upon logging out of a world
 2 = Toggle status is saved upon logging out of a world and read upon logging into a world
+
+stop_delay: The number of ticks the trigger will be unable to become active again for after it stops being
+active
 ```
 
 ## Simple Trigger List
