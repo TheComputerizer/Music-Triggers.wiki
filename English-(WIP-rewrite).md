@@ -922,148 +922,35 @@ Requires: NONE
 
 See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `acidrain`, `adventure`, `blizzard`, `bloodmoon`, `bluemoon`, `cloudy`, `creative`, `dead`, `drowning`, `elytra`, `fallingstars`, `fishing`, `harvestmoon`, `home`, `hurricane`, `lightrain`, `lowhp`, `pet`, `raining`, `sandstorm`, `snowing`, `spectator`, `storming`, and `underwater`.
 
-### raining
+### acidrain
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when it is raining.
+Activates when it is acid raining
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### adventure
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is in adventure mode.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: NONE
 
-### storming
+### blizzard
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when it is thundering
+Activates during a blizzard
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: NONE
-
-### snowing
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when it is snowing
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### lowhp
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is at or below the health threshold.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `level`
-
-```
-level: The current percentage of max health for the player
-```
-
-### dead
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is dead.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### creative
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is in creative mode.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### spectator
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is in spectator mode.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### pet
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when there a pet owned by the player within 16 blocks of the player's position.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### underwater
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is underwater.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### elytra
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is flying with an elytra
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### fishing
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is fishing in water.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: NONE
-
-### drowning
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player's air level is below the set level.
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `level`
-
-```
-level: The air level the player must be at for the trigger to activate. Maximum air level is 300.
-```
-
-### home
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is close to their respawn position
-
-Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
-
-Requires: NONE
-
-```
-detection_range: The range in blocks the player needs to be from their respawn position. 
-The default value is 16 blocks
-```
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
 
 ### bloodmoon
 
@@ -1085,15 +972,60 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 
 Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
 
-### harvestmoon
+
+### cloudy
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when a harvestmoon is active
+Activates during a cloudy weather event
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2) or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### creative
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is in creative mode.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### dead
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is dead.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### drowning
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player's air level is below the set level.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `level`
+
+```
+level: The air level the player must be at for the trigger to activate. Maximum air level is 300.
+```
+
+### elytra
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is flying with an elytra
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
 
 ### fallingstars
 
@@ -1104,6 +1036,41 @@ Activates when stars are falling
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2)
+
+### fishing
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is fishing in water.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### harvestmoon
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when a harvestmoon is active
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Nyx](https://www.curseforge.com/minecraft/mc-mods/nyx) (1.12.2) or [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5)
+
+### home
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is close to their respawn position
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: NONE
+
+```
+detection_range: The range in blocks the player needs to be from their respawn position. 
+The default value is 16 blocks
+```
 
 ### hurricane
 
@@ -1119,6 +1086,50 @@ Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-
 detection_range: The range that will be checked for a hurricane. The default value is 16
 ```
 
+### lightrain
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when it is lightly raining
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+
+### lowhp
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is at or below the health threshold.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `level`
+
+```
+level: The current percentage (0-100) of max health for the player
+```
+
+### pet
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when there a pet owned by the player within 16 blocks of the player's position.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
+### raining
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when it is raining.
+
+Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: NONE
+
 ### sandstorm
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
@@ -1133,45 +1144,45 @@ Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-
 detection_range: The range that will be checked for a sandstorm. The default value is 16
 ```
 
-### acidrain
+### snowing
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when it is acid raining
+Activates when it is snowing
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+Requires: NONE
 
-### blizzard
+### spectator
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates during a blizzard
+Activates when the player is in spectator mode.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+Requires: NONE
 
-### lightrain
+### storming
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when it is lightly raining
+Activates when it is thundering
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+Requires: NONE
 
-### cloudy
+### underwater
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates during a cloudy weather event
+Activates when the player is underwater.
 
 Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
-Requires: [Better Weather](https://www.curseforge.com/minecraft/mc-mods/better-weather) (1.16.5)
+Requires: NONE
 
 ## Trigger Holder List
 
