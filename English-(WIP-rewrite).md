@@ -3,6 +3,7 @@ WIP rewrite of the wiki for incomplete/missing features from the original page a
 # Index
 
 Latest Mod version: `?.?.?`
+
 * [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 * [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
 	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
@@ -1184,11 +1185,11 @@ Accepts: `priority`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `star
 
 Requires: NONE
 
-## Trigger Holder List
+## Holder Trigger List
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `difficulty`, `time`, `light`, `height`, `riding`, `dimension`, `biome`, `structure`, `mob`, `victory`, `gui`, `effect`, `zones`, `pvp`, `advancement`, `statistic`, `command`, `raid`, `gamestage`, `rainintensity`, `tornado`, `moon`, and `season`
+See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `advancement`, `biome`, `blockentity`, `command`, `difficulty`, `dimension`, `effect`, `gamestage`, `gui`, `height`, `inventory`, `light`, `mob`, `moon`, `pvp`, `raid`, `rainintensity`, `riding`, `season`, `statistic`, `structure`, `time`, `tornado`, `victory`, and `zones`
 
 ### difficulty
 
@@ -1207,6 +1208,58 @@ level: The required difficulty level of the current world.
 2 = Normal
 3 = Hard
 4 = hardcore
+```
+
+### height
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates under certain height conditions based on the y level of the player,
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `check_for_sky`, `check_above_level`
+
+Requires: `identifier`, `level`
+
+```
+level: The y level the player must be under.
+
+check_for_sky: Determines if there must be blocks above the player's head for the trigger to be active.
+This is true by default.
+
+check_above_level: Reverses the height check so the player must be above the set level instead of under.
+If this is true, check_for_sky will be ignored.
+```
+
+### light
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates under certain light conditions
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `light_type`
+
+Requires: `identifier`, `level`
+
+```
+level: The light level must be at or below this. Accepts integer values between 0-15.
+
+light_type: The type of light that gets checked for. Accepts "block", "sky", or "any" for either of those.
+```
+
+### riding
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is riding something
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`
+
+```
+resource_name: A list mob display names or ids that the entity being ridden must match. If not included, the 
+trigger will be active for any entity being ridden. If the display name is being checked against, the resource
+name must match exactly, but if the id is used, it is allowed to partially match.
 ```
 
 ### time
@@ -1243,58 +1296,6 @@ moon_phase: The phase of the moon that must be current in the world
 lowest_day_number: The minimum required day number of the world.
 
 highest_day_number: The maximum day number of the world.
-```
-
-### light
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates under certain light conditions
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `light_type`
-
-Requires: `identifier`, `level`
-
-```
-level: The light level must be at or below this. Accepts integer values between 0-15.
-
-light_type: The type of light that gets checked for. Accepts "block", "sky", or "any" for either of those.
-```
-
-### height
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates under certain height conditions based on the y level of the player,
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `check_for_sky`, `check_above_level`
-
-Requires: `identifier`, `level`
-
-```
-level: The y level the player must be under.
-
-check_for_sky: Determines if there must be blocks above the player's head for the trigger to be active.
-This is true by default.
-
-check_above_level: Reverses the height check so the player must be above the set level instead of under.
-If this is true, check_for_sky will be ignored.
-```
-
-### riding
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is riding something
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`
-
-```
-resource_name: A list mob display names or ids that the entity being ridden must match. If not included, the 
-trigger will be active for any entity being ridden. If the display name is being checked against, the resource
-name must match exactly, but if the id is used, it is allowed to partially match.
 ```
 
 ### dimension
