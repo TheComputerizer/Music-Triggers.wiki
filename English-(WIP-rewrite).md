@@ -122,13 +122,19 @@ Before getting into the specifics of how things work, there are some things that
 
 A trigger is basically an in-game event that you can attach to a song to control when that song is able to play. There are many different triggers that are able to be accessed, but the most important thing to note is that there are 2 different types
 
+### Basic Triggers
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+A basic trigger is a special type of simple trigger (see below) that has specific activation conditions which make it unable to be used in trigger combinations. These triggers are unaffected by the priority system and may not utilize all of its [Universal Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
+
 ### Simple Triggers
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
 A simple trigger is a trigger that can only accept a few different parameters and may not require any to be present at all in some cases. These are the easiest to use "as is" and do not require much configuration
 
-### Trigger Holders
+### Holder Triggers
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
@@ -878,19 +884,25 @@ stop_delay: The number of ticks the trigger will be unable to become active agai
 active
 ```
 
-## Simple Trigger List
+## Basic Trigger List
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `loading`, `menu`, `generic`, `raining`, `storming`, `snowing`, `lowhp`, `dead`, `creative`, `spectator`, `pet`, `underwater`, `elytra`, `fishing`, `drowning`, `home`, `bloodmoon`, `bluemoon`, `harvestmoon`, `fallingstars`, `hurricane`, `sandstorm`, `acidrain`, `blizzard`, `cloudy`, and `lightrain`.
+See [basic triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#basic-triggers) for more information. The accepted basic triggers are `generic`, `loading`, and `menu`.
+
+### generic
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Only activates when there are no other triggers active and a world is loaded.
+
+Requires: NONE
 
 ### loading
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates while the game is loading before the title screen is shown.
-
-Accepts no parameters on its own, but is still affected by the [universal trigger parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
+Activates while the game is loading before the title screen is shown. Any resource based songs attached to the loading trigger will be unable to play until resources are loaded. Commands, image cards, and title cards will not be run.
 
 Requires: NONE
 
@@ -898,21 +910,17 @@ Requires: NONE
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates on the title screen before a world is joined.
+Activates on the title screen before a world is joined. Commands, image cards, and title cards will not be run.
 
 Accepts no parameters on its own, but is still affected by the [universal trigger parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#universal-parameters)
 
 Requires: NONE
 
-### generic
+## Simple Trigger List
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates only when there are no other triggers active.
-
-Accepts: `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`
-
-Requires: NONE
+See [simple triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers) for more information. The accepted simple triggers are `acidrain`, `adventure`, `blizzard`, `bloodmoon`, `bluemoon`, `cloudy`, `creative`, `dead`, `drowning`, `elytra`, `fallingstars`, `fishing`, `harvestmoon`, `home`, `hurricane`, `lightrain`, `lowhp`, `pet`, `raining`, `sandstorm`, `snowing`, `spectator`, `storming`, and `underwater`.
 
 ### raining
 
