@@ -1,6 +1,6 @@
 # Index
 
-Latest Mod version: `6.3.1` (Some 6.3+ info that I never got around to writing is missing)
+Latest Mod version: `6.3.1` (Some 6.3+ info that I never got around to writing is missing from this page)
 
 * [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 * [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
