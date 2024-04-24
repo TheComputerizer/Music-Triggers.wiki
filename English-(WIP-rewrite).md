@@ -1191,126 +1191,21 @@ Requires: NONE
 
 See [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders) for more information. The accepted trigger holders are `advancement`, `biome`, `blockentity`, `command`, `difficulty`, `dimension`, `effect`, `gamestage`, `gui`, `height`, `inventory`, `light`, `mob`, `moon`, `pvp`, `raid`, `rainintensity`, `riding`, `season`, `statistic`, `structure`, `time`, `tornado`, `victory`, and `zones`
 
-### difficulty
+### advancement
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates when the difficulty of the world matches the set level.
+Activates when a player gains an advancement
 
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `level`
-
-```
-level: The required difficulty level of the current world.
-0 = Peaceful
-1 = Easy
-2 = Normal
-3 = Hard
-4 = hardcore
-```
-
-### height
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates under certain height conditions based on the y level of the player,
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `check_for_sky`, `check_above_level`
-
-Requires: `identifier`, `level`
-
-```
-level: The y level the player must be under.
-
-check_for_sky: Determines if there must be blocks above the player's head for the trigger to be active.
-This is true by default.
-
-check_above_level: Reverses the height check so the player must be above the set level instead of under.
-If this is true, check_for_sky will be ignored.
-```
-
-### light
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates under certain light conditions
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `light_type`
-
-Requires: `identifier`, `level`
-
-```
-level: The light level must be at or below this. Accepts integer values between 0-15.
-
-light_type: The type of light that gets checked for. Accepts "block", "sky", or "any" for either of those.
-```
-
-### riding
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when the player is riding something
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`
-
-```
-resource_name: A list mob display names or ids that the entity being ridden must match. If not included, the 
-trigger will be active for any entity being ridden. If the display name is being checked against, the resource
-name must match exactly, but if the id is used, it is allowed to partially match.
-```
-
-### time
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates under specific time, day, and moon conditions.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `time_bundle`, `start_hour`, `end_hour`, `moon_phase`, `lowest_day_number`, `highest_day_number`
-
-Requires: `identifier`, `time_bundle` OR `start_hour`
-
-```
-time_bundle: Preset time bundles for the convenience of not having to figure out how the hours work.
-Accepted values are "day", "night", "sunrise", and "sunset".
-
-start_hour: The hour of the day between 0-24 the trigger can activate. Daytime starts at 0 and nighttime starts 
-at 13. Decimal values are accepted.
-
-end_hour: The hour of the day between 0-24 the trigger is no longer active. The default is 3 hours after the 
-start_hour. Decimal values are accepted.
-
-moon_phase: The phase of the moon that must be current in the world
-0 = Any moon phase
-1 = Full Moon
-2 = Waning Gibbous
-3 = Last Quarter
-4 = Waning Crescent
-5 = New Moon
-6 = Waxing Crescent
-7 = First Quarter
-8 = Waxing Gibbous
-
-lowest_day_number: The minimum required day number of the world.
-
-highest_day_number: The maximum day number of the world.
-```
-
-### dimension
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on the dimension the player is in
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: `identifier`, `resource_name`
 
+Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
+
 ```
-resource_name: A list of dimension ids. If in 1.12.2, it is recommended to use numerical IDs to guard against
-mods that register null dimension names. The dimension id is allowed to partially match.
+resource_name: A list of advancement names that are allowed to partially match one of the
+the advancement gained by the player.
 ```
 
 ### biome
@@ -1342,18 +1237,164 @@ biome_rainfall: The amount of precipitation the biome must receive.
 check_higher_rainfall: Reverses the rainfall check so it is the maximum rather than the minimum
 ```
 
-### structure
+### blockentity
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-Activates based on the structure the player is in
+Activates based on tile entities that are around the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `resource_name`, `detection_range`, `detection_y_ratio`
+
+Requires: `identifier`, `resource_name`
+
+### command
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`
+
+Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
+
+### difficulty
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the difficulty of the world matches the set level.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `level`
+
+```
+level: The required difficulty level of the current world.
+0 = Peaceful
+1 = Easy
+2 = Normal
+3 = Hard
+4 = hardcore
+```
+
+### dimension
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on the dimension the player is in
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
 Requires: `identifier`, `resource_name`
 
 ```
-resource_name: A list of structure ids where any are allowed to partially match the current structure.
+resource_name: A list of dimension ids. If in 1.12.2, it is recommended to use numerical IDs to guard against
+mods that register null dimension names. The dimension id is allowed to partially match.
+```
+
+### effect
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on the potion effects currently applied to the player.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of effect names that are allowed to partially match one of the
+effects the player currently has applied
+```
+
+### gamestage
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on whether the player has or does not certain gamestages.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `is_whitelist`
+
+Requires: [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `resource_name`
+
+```
+resource_name: A list of stage names that the player must contain at least one of.
+
+is_whitelist: If this is false, the player is not allowed to have any of the stage names
+listed in the resource_name parameter.
+```
+
+### gui
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on the current GUI being displayed. Note that the implementation of this is currently kinda dumb, so other than the CREDITS case you might not want to use it.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of GUI class names that are allowed to partially match the class powering 
+the current GUI screen.
+```
+
+### height
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates under certain height conditions based on the y level of the player,
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `check_for_sky`, `check_above_level`
+
+Requires: `identifier`, `level`
+
+```
+level: The y level the player must be under.
+
+check_for_sky: Determines if there must be blocks above the player's head for the trigger to be active.
+This is true by default.
+
+check_above_level: Reverses the height check so the player must be above the set level instead of under.
+If this is true, check_for_sky will be ignored.
+```
+
+### inventory
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on certain items in certain slots of the player's inventory
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `items`, `slots`
+
+Requires: `identifier`, `items`
+
+```
+items: Determines the items that are allowed to match the specified slots. Accepts a list of [WIP]
+
+slots: Determines the inventory slots that will be checked for the matched items. Accepts a list
+of strings where each element correlates to a slot or group of slots to match. Valid elements include
+"MAINHAND", "OFFHAND", "HOTBAR", "ARMOR", "ANY", or a specific slot number. "MAINHAND" checks the
+item currently held in the main hand, "OFFHAND" checks the item currently held in the off hand,
+"HOTBAR" checks all 9 hotbar slots, "ARMOR" checks the 4 armor slots, and "ANY" is the default that
+checks all inventory slots.
+```
+
+### light
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates under certain light conditions
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `light_type`
+
+Requires: `identifier`, `level`
+
+```
+level: The light level must be at or below this. Accepts integer values between 0-15.
+
+light_type: The type of light that gets checked for. Accepts "block", "sky", or "any" for either of those.
 ```
 
 ### mob
@@ -1417,6 +1458,175 @@ victory_percentage: The percentage of entities able to activate the trigger in r
 parameter that need to be dead for the corresponding victory trigger to activate
 ```
 
+### moon
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates during a custom moon event.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5), `identifier`, `resource_name`
+
+```
+resource_name: A list of moon names that the current moon event is allowed to partially match.
+```
+
+### pvp
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when a player is damaged by another player
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `persistence`
+
+### raid
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates during a raid.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: (1.16.5+), `identifier`
+
+```
+level: The minimum wave number that the raid must reach before the trigger can activate.
+```
+
+### rainintensity
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on the current rain strength.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Dynamic Surroundings](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings) (1.12.2, 1.16.5), `identifier`, `level`
+
+```
+level: The current percentage strength of the rain must be greater than this value
+```
+
+### riding
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates when the player is riding something
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`
+
+```
+resource_name: A list mob display names or ids that the entity being ridden must match. If not included, the 
+trigger will be active for any entity being ridden. If the display name is being checked against, the resource
+name must match exactly, but if the id is used, it is allowed to partially match.
+```
+
+### season
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates during a season
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `level`
+
+```
+level: The current season must be this.
+0 = Spring
+1 = Summer
+2 = Autumn
+3 = Winter
+```
+
+### statistic
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on a stat value of the player
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`, `level`
+
+```
+resource_name: A list of stat names that are allowed to partially match at least 1 stat id.
+
+level: The numerical value of any matching stat must be greater than this
+```
+
+### structure
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates based on the structure the player is in
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
+
+Requires: `identifier`, `resource_name`
+
+```
+resource_name: A list of structure ids where any are allowed to partially match the current structure.
+```
+
+### time
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates under specific time, day, and moon conditions.
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `time_bundle`, `start_hour`, `end_hour`, `moon_phase`, `lowest_day_number`, `highest_day_number`
+
+Requires: `identifier`, `time_bundle` OR `start_hour`
+
+```
+time_bundle: Preset time bundles for the convenience of not having to figure out how the hours work.
+Accepted values are "day", "night", "sunrise", and "sunset".
+
+start_hour: The hour of the day between 0-24 the trigger can activate. Daytime starts at 0 and nighttime starts 
+at 13. Decimal values are accepted.
+
+end_hour: The hour of the day between 0-24 the trigger is no longer active. The default is 3 hours after the 
+start_hour. Decimal values are accepted.
+
+moon_phase: The phase of the moon that must be current in the world
+0 = Any moon phase
+1 = Full Moon
+2 = Waning Gibbous
+3 = Last Quarter
+4 = Waning Crescent
+5 = New Moon
+6 = Waxing Crescent
+7 = First Quarter
+8 = Waxing Gibbous
+
+lowest_day_number: The minimum required day number of the world.
+
+highest_day_number: The maximum day number of the world.
+```
+
+### tornado
+
+[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
+
+Activates if there is a tornado at or above the correct level nearby
+
+Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
+
+Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) (1.12.2), `identifier`
+
+```
+level: The current level of the tornado must be at or above this level. 
+Accepts integer values between 0-5
+
+detection_range: The range that will be checked for a tornado. The default value is 16
+```
+
 ### victory
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
@@ -1430,36 +1640,6 @@ Requires: `identifier`, `persistence`
 ```
 victory_timeout: The number of ticks after the last known time an entity was able to activate its associated
 trigger that it is allowed to activate a victory trigger for
-```
-
-### gui
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on the current GUI being displayed. Note that the implementation of this is currently kinda dumb, so other than the CREDITS case you might not want to use it.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `resource_name`
-
-```
-resource_name: A list of GUI class names that are allowed to partially match the class powering 
-the current GUI screen.
-```
-
-### effect
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on the potion effects currently applied to the player.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `resource_name`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `resource_name`
-
-```
-resource_name: A list of effect names that are allowed to partially match one of the
-effects the player currently has applied
 ```
 
 ### zones
@@ -1484,186 +1664,6 @@ zone_max_y: The player's y coordinate must be less than this value
 zone_min_z: The player's z coordinate must be greater than this value
 
 zone_max_z: The player's z coordinate must be less than this value
-```
-
-### pvp
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when a player is damaged by another player
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `persistence`
-
-### advancement
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates when a player gains an advancement
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `resource_name`
-
-Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
-
-```
-resource_name: A list of advancement names that are allowed to partially match one of the
-the advancement gained by the player.
-```
-
-### statistic
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on a stat value of the player
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `level`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`, `resource_name`, `level`
-
-```
-resource_name: A list of stat names that are allowed to partially match at least 1 stat id.
-
-level: The numerical value of any matching stat must be greater than this
-```
-
-### command
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: `identifier`
-
-Note that this trigger is only really active for 1 tick, so either the persistence parameter or a must_finish song parameter is a soft requirement if you actually want to make use of it.
-
-### blockentity
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on tile entities that are around the player.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `resource_name`, `detection_range`, `detection_y_ratio`
-
-Requires: `identifier`, `resource_name`
-
-### inventory
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on certain items in certain slots of the player's inventory
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `items`, `slots`
-
-Requires: `identifier`, `items`
-
-```
-items: Determines the items that are allowed to match the specified slots. Accepts a list of [WIP]
-
-slots: Determines the inventory slots that will be checked for the matched items. Accepts a list
-of strings where each element correlates to a slot or group of slots to match. Valid elements include
-"MAINHAND", "OFFHAND", "HOTBAR", "ARMOR", "ANY", or a specific slot number. "MAINHAND" checks the
-item currently held in the main hand, "OFFHAND" checks the item currently held in the off hand,
-"HOTBAR" checks all 9 hotbar slots, "ARMOR" checks the 4 armor slots, and "ANY" is the default that
-checks all inventory slots.
-```
-
-### raid
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates during a raid.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: (1.16.5+), `identifier`
-
-```
-level: The minimum wave number that the raid must reach before the trigger can activate.
-```
-
-### gamestage
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on whether the player has or does not certain gamestages.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `is_whitelist`
-
-Requires: [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `resource_name`
-
-```
-resource_name: A list of stage names that the player must contain at least one of.
-
-is_whitelist: If this is false, the player is not allowed to have any of the stage names
-listed in the resource_name parameter.
-```
-
-### rainintensity
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates based on the current rain strength.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: [Dynamic Surroundings](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings) (1.12.2, 1.16.5), `identifier`, `level`
-
-```
-level: The current percentage strength of the rain must be greater than this value
-```
-
-### tornado
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates if there is a tornado at or above the correct level nearby
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`, `detection_range`
-
-Requires: [Weather, Storms & Tornadoes](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) (1.12.2), `identifier`
-
-```
-level: The current level of the tornado must be at or above this level. 
-Accepts integer values between 0-5
-
-detection_range: The range that will be checked for a tornado. The default value is 16
-```
-
-### moon
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates during a custom moon event.
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `resource_name`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) (1.16.5), `identifier`, `resource_name`
-
-```
-resource_name: A list of moon names that the current moon event is allowed to partially match.
-```
-
-### season
-
-[Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
-
-Activates during a season
-
-Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `level`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
-
-Requires: [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (1.12.2, 1.16.5, 1.18.2 Forge, 1.19.2 Forge), `identifier`, `level`
-
-```
-level: The current season must be this.
-0 = Spring
-1 = Summer
-2 = Autumn
-3 = Winter
 ```
 
 
