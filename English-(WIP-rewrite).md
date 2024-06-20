@@ -102,14 +102,6 @@ Latest Mod version: `?.?.?`
 * [Miscellaneous Features](https://github.com/TheComputerizer/Music-Triggers/wiki/English#miscellaneous-features)
 	* [Music Discs](https://github.com/TheComputerizer/Music-Triggers/wiki/English#music-discs)
 * [Issues & Support](https://github.com/TheComputerizer/Music-Triggers/wiki/English#issues--support)
-* [Important Concepts](https://github.com/TheComputerizer/Music-Triggers/wiki/English#important-concepts)
-	* [Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#triggers)
-		* [Simple Triggers](https://github.com/TheComputerizer/Music-Triggers/wiki/English#simple-triggers)
-		* [Trigger Holders](https://github.com/TheComputerizer/Music-Triggers/wiki/English#trigger-holders)
-	* [Parameters](https://github.com/TheComputerizer/Music-Triggers/wiki/English#parameters)
-	* [TOML files](https://github.com/TheComputerizer/Music-Triggers/wiki/English#toml-files)
-		* [Tables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#tables)
-		* [Variables](https://github.com/TheComputerizer/Music-Triggers/wiki/English#variables)
 
 # Important Concepts
 
