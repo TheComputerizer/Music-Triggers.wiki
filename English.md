@@ -1493,7 +1493,7 @@ level: The numerical value of any matching stat must be greater than this
 
 [Index](https://github.com/TheComputerizer/Music-Triggers/wiki/English#index)
 
-A special trigger that allows for activation upon running the command '/commandtrigger identifier' where `identifier` pertains to the instance of the command trigger that is being queried.
+A special trigger that allows for activation upon running the command '/musictriggers [player] commandtrigger [identifier]' or '/mt [player] commandtrigger [identifier]' where `[identifier]` pertains to the instance of the command trigger that is being queried.
 
 Accepts: `priority`, `identifier`, `fade_in`, `fade_out`, `trigger_delay`, `song_delay`, `start_toggled`, `not`, `persistence`, `start_delay`, `passive_persistence`, `toggle_inactive_playable`
 
