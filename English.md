@@ -1,6 +1,8 @@
 # Index
 
-Latest Mod version: `6.3.1` (Some 6.3+ info that I never got around to writing is missing from this page)
+This wiki pertains to `6.2` with some (but not all) information updated for `6.3.1`
+
+For information pertaining `7.0.0`, see the [Modded Mincraft Wiki page](https://moddedmc.wiki/en/project/musictriggers/docs)
 
 * [In Game GUI](https://github.com/TheComputerizer/Music-Triggers/wiki/English#in-game-gui)
 * [File Structure](https://github.com/TheComputerizer/Music-Triggers/wiki/English#file-structure)
